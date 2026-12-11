@@ -217,14 +217,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
 .tp-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--tp-red);font-weight:700}
 .tp-faq details[open] summary:after{content:"\2212"}
 .tp-faq details p{padding:0 20px 18px;color:var(--tp-grey);margin:0}
-.tp-form{background:#fff;border:1px solid var(--tp-line);border-radius:12px;padding:24px}
-.tp-form-grid{display:grid;grid-template-columns:1fr;gap:14px}
-.tp-form label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
-.tp-form input,.tp-form select,.tp-form textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #c9ced6;border-radius:6px;background:#fff;color:var(--tp-ink)}
-.tp-form input:focus,.tp-form select:focus,.tp-form textarea:focus{outline:3px solid rgba(226,51,74,.25);border-color:var(--tp-red)}
-.tp-form textarea{min-height:110px;resize:vertical}
-.tp-form .tp-full{grid-column:1/-1}
-.tp-form .tp-note{font-size:.85rem;color:var(--tp-grey);margin:12px 0 0}
 .tp-band{background:var(--tp-red);color:#fff;padding:48px 0}
 .tp-band h2{color:#fff;margin-bottom:8px;font-size:clamp(1.5rem,3vw,2rem)}
 .tp-main .tp-band .tp-btn-ghost{border-color:#fff;color:#fff}
@@ -245,7 +237,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
   .tp-grid-3{grid-template-columns:repeat(2,1fr)}
   .tp-guide-grid{grid-template-columns:repeat(3,1fr);gap:20px}
   .tp-brand-grid{grid-template-columns:repeat(2,1fr);gap:20px}
-  .tp-form-grid{grid-template-columns:1fr 1fr}
 }
 @media (min-width:900px){
   .tp-brand-grid{grid-template-columns:repeat(3,1fr);gap:20px}
@@ -677,55 +668,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
   </div>
 </section>
 
-<section class="tp-section" id="enquire">
-  <div class="tp-wrap">
-    <div class="tp-head">
-      <h2>Request a linehaul &amp; prime mover tyre quote</h2>
-      <p class="tp-lead">Tell us your prime mover or trailer type, axle position, tyre size, and quantity and we will get back to you with wholesale pricing and availability.</p>
-    </div>
-    <form class="tp-form" id="tp-enquiry" novalidate>
-      <div class="tp-form-grid">
-        <div><label for="tp-name">Full name *</label><input id="tp-name" name="name" type="text" autocomplete="name" required></div>
-        <div><label for="tp-email">Email *</label><input id="tp-email" name="email" type="email" autocomplete="email" required></div>
-        <div><label for="tp-phone">Phone</label><input id="tp-phone" name="phone" type="tel" autocomplete="tel"></div>
-        <div>
-          <label for="tp-vehicle">Vehicle / axle type *</label>
-          <select id="tp-vehicle" name="vehicle" required>
-            <option value="">Select a vehicle or axle type</option>
-            <option>Prime Mover — Steer</option>
-            <option>Prime Mover — Drive</option>
-            <option>B-Double / Road Train Trailer</option>
-            <option>Low-Loader / Drop-Deck Trailer</option>
-          </select>
-        </div>
-        <div><label for="tp-truck-model">Prime mover / trailer brand &amp; model</label><input id="tp-truck-model" name="truck_model" type="text" placeholder="e.g. Kenworth T610, Volvo FH16, Freighter B-Double"></div>
-        <div><label for="tp-size">Tyre size</label><input id="tp-size" name="size" type="text" placeholder="e.g. 11R22.5, 295/80R22.5, 385/65R22.5"></div>
-        <div class="tp-full">
-          <label for="tp-model">Tyre model of interest</label>
-          <select id="tp-model" name="model">
-            <option value="">Not sure yet</option>
-            <option>Triangle 11R22.5 Highway Steer (16PR)</option>
-            <option>Triangle 11R22.5 Linehaul Drive (16PR)</option>
-            <option>Triangle 11R22.5 Trailer &amp; All-Position (16PR)</option>
-            <option>Triangle 295/80R22.5 Heavy Highway Steer</option>
-            <option>Triangle 295/80R22.5 Linehaul Drive</option>
-            <option>Triangle 385/65R22.5 Super Single (20PR)</option>
-            <option>Triangle 12R22.5 Heavy Linehaul</option>
-            <option>Triangle 275/70R22.5 Low-Profile Trailer (16PR)</option>
-            <option>Triangle 265/70R19.5 Heavy Trailer</option>
-            <option>Triangle 255/70R22.5 Low-Deck Trailer (16PR)</option>
-          </select>
-        </div>
-        <div class="tp-full"><label for="tp-msg">Message</label><textarea id="tp-msg" name="message" placeholder="Tell us your axle positions, fleet size, and delivery postcode"></textarea></div>
-        <div class="tp-full">
-          <button class="tp-btn tp-btn-primary" type="submit">Request a quote</button>
-          <p class="tp-note">Sending opens your email app with your enquiry addressed to sales@jbityres.com.au.</p>
-        </div>
-      </div>
-    </form>
-  </div>
-</section>
-
 <section class="tp-band">
   <div class="tp-wrap tp-band-inner tp-band-row">
     <div class="tp-band-copy">
@@ -743,49 +685,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
 
 
 </div>
-<script>
-  (function () {
-    var quoteBtns = Array.prototype.slice.call(document.querySelectorAll('[data-quote-model], [data-quote-size]'));
-    quoteBtns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var modelSelect = document.getElementById('tp-model');
-        var sizeInput = document.getElementById('tp-size');
-        var modelVal = btn.getAttribute('data-quote-model');
-        var sizeVal = btn.getAttribute('data-quote-size');
-
-        if (modelSelect && modelVal) modelSelect.value = modelVal;
-        if (sizeInput && sizeVal) sizeInput.value = sizeVal;
-      });
-    });
-
-    var form = document.getElementById('tp-enquiry');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = new FormData(form);
-      var name = (f.get('name') || '').trim();
-      var email = (f.get('email') || '').trim();
-      if (!name || !email || !f.get('vehicle')) {
-        alert('Please fill in your name, email and vehicle or axle type.');
-        return;
-      }
-      var lines = [
-        'Name: ' + name,
-        'Email: ' + email,
-        'Phone: ' + (f.get('phone') || '-'),
-        'Vehicle / axle type: ' + f.get('vehicle'),
-        'Prime mover / trailer brand & model: ' + (f.get('truck_model') || '-'),
-        'Tyre size: ' + (f.get('size') || '-'),
-        'Tyre model: ' + (f.get('model') || 'Not sure yet'),
-        '',
-        (f.get('message') || '')
-      ];
-      var subject = 'Linehaul & prime mover tyre enquiry - ' + name;
-      window.location.href = 'mailto:sales@jbityres.com.au?subject=' +
-        encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-    });
-  })();
-</script>
 <script defer src="../assets/jbi/alpine.min.js"></script>
 </body>
 </html>
