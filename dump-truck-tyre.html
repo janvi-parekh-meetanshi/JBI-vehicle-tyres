@@ -193,14 +193,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
 .tp-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--tp-red);font-weight:700}
 .tp-faq details[open] summary:after{content:"\2212"}
 .tp-faq details p{padding:0 20px 18px;color:var(--tp-grey);margin:0}
-.tp-form{background:#fff;border:1px solid var(--tp-line);border-radius:12px;padding:24px}
-.tp-form-grid{display:grid;grid-template-columns:1fr;gap:14px}
-.tp-form label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
-.tp-form input,.tp-form select,.tp-form textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #c9ced6;border-radius:6px;background:#fff;color:var(--tp-ink)}
-.tp-form input:focus,.tp-form select:focus,.tp-form textarea:focus{outline:3px solid rgba(226,51,74,.25);border-color:var(--tp-red)}
-.tp-form textarea{min-height:110px;resize:vertical}
-.tp-form .tp-full{grid-column:1/-1}
-.tp-form .tp-note{font-size:.85rem;color:var(--tp-grey);margin:12px 0 0}
 .tp-band{background:var(--tp-red);color:#fff;padding:48px 0}
 .tp-band h2{color:#fff;margin-bottom:8px;font-size:clamp(1.5rem,3vw,2rem)}
 .tp-main .tp-band .tp-btn-ghost{border-color:#fff;color:#fff}
@@ -221,7 +213,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
   .tp-grid-3{grid-template-columns:repeat(2,1fr)}
   .tp-guide-grid{grid-template-columns:repeat(3,1fr);gap:20px}
   .tp-brand-grid{grid-template-columns:repeat(2,1fr);gap:20px}
-  .tp-form-grid{grid-template-columns:1fr 1fr}
 }
 @media (min-width:900px){
   .tp-brand-grid{grid-template-columns:repeat(3,1fr);gap:20px}
@@ -670,40 +661,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
   </div>
 </section>
 
-<section class="tp-section" id="enquire">
-  <div class="tp-wrap">
-    <form class="tp-form" id="tp-enquiry" novalidate style="background:#f5f6f8;border:1px solid #e3e6ea;border-radius:14px;padding:28px;max-width:640px;margin:0 auto">
-      <div style="margin-bottom:18px">
-        <h2 style="font-size:1.35rem;margin:0 0 4px;color:#111418">Quick enquiry</h2>
-        <p style="margin:0;font-size:.86rem;color:#5b6470"><span style="color:#e2334a">*</span> Required fields</p>
-      </div>
-      <div class="tp-form-grid" style="gap:14px">
-        <div><input id="tp-name" name="name" type="text" autocomplete="name" placeholder="Your name *" required></div>
-        <div><input id="tp-business" name="business" type="text" autocomplete="organization" placeholder="Business name *" required></div>
-        <div><input id="tp-email" name="email" type="email" autocomplete="email" placeholder="Email address *" required></div>
-        <div><input id="tp-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number *" required></div>
-        <div class="tp-full">
-          <select id="tp-vehicle" name="vehicle" required>
-            <option value="">What are you after? *</option>
-            <option>Articulated Dump Truck (ADT) Tyres</option>
-            <option>Rigid Dump Truck Tyres</option>
-            <option>Scraper / Earthmover Tyres</option>
-            <option>Fleet / Wholesale Quote</option>
-          </select>
-        </div>
-        <div class="tp-full">
-          <input id="tp-size" name="size" type="text" placeholder="Sizes and quantity — e.g. 8 × 23.5R25, 20 × 11R22.5">
-          <p style="margin:6px 0 0;font-size:.82rem;color:#5b6470">The more specific you are here, the faster the quote comes back.</p>
-        </div>
-        <div class="tp-full"><textarea id="tp-msg" name="message" rows="4" placeholder="Anything else — machine type, delivery suburb, when you need it by"></textarea></div>
-        <div class="tp-full">
-          <button class="tp-btn tp-btn-primary" type="submit" style="width:100%;border-radius:8px">Send Enquiry</button>
-        </div>
-      </div>
-    </form>
-  </div>
-</section>
-
 <section class="tp-band">
   <div class="tp-wrap tp-band-inner tp-band-row">
     <div class="tp-band-copy">
@@ -721,49 +678,6 @@ body{background:var(--tp-white);color:var(--tp-ink)}
 
 
 </div>
-<script>
-  (function () {
-    var quoteBtns = Array.prototype.slice.call(document.querySelectorAll('[data-quote-model], [data-quote-size]'));
-    quoteBtns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var modelSelect = document.getElementById('tp-model');
-        var sizeInput = document.getElementById('tp-size');
-        var modelVal = btn.getAttribute('data-quote-model');
-        var sizeVal = btn.getAttribute('data-quote-size');
-
-        if (modelSelect && modelVal) modelSelect.value = modelVal;
-        if (sizeInput && sizeVal) sizeInput.value = sizeVal;
-      });
-    });
-
-    var form = document.getElementById('tp-enquiry');
-    if (!form) return;
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = new FormData(form);
-      var name = (f.get('name') || '').trim();
-      var email = (f.get('email') || '').trim();
-      if (!name || !email || !f.get('vehicle')) {
-        alert('Please fill in your name, email and truck type.');
-        return;
-      }
-      var lines = [
-        'Name: ' + name,
-        'Email: ' + email,
-        'Phone: ' + (f.get('phone') || '-'),
-        'Truck type: ' + f.get('vehicle'),
-        'Truck brand & model: ' + (f.get('truck_model') || '-'),
-        'Tyre size: ' + (f.get('size') || '-'),
-        'Tyre model: ' + (f.get('model') || 'Not sure yet'),
-        '',
-        (f.get('message') || '')
-      ];
-      var subject = 'Dump truck tyre enquiry - ' + name;
-      window.location.href = 'mailto:sales@jbityres.com.au?subject=' +
-        encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-    });
-  })();
-</script>
 <script defer src="../assets/jbi/alpine.min.js"></script>
 </body>
 </html>
