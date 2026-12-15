@@ -152,7 +152,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-tag{display:inline-block;align-self:flex-start;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#f3f4f6;color:var(--tp-ink);padding:6px 12px;border-radius:4px;margin-bottom:12px;line-height:1.2}
 #range{background:#FFFFFF}
 .tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:12px;padding:20px;color:#1A1D20;display:grid;grid-template-columns:145px 1fr;grid-template-rows:auto auto 1fr;gap:16px;align-items:start}
-.tp-product .tp-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#D62839;background:transparent;padding:0;margin-bottom:4px;border-radius:0}
+.tp-product .tp-tag{display:none!important}
 .tp-product h3{font-size:17px;line-height:1.3;color:#1A1D20;margin:0 0 6px;font-weight:700}
 .tp-product-img{position:relative;overflow:hidden;width:145px;height:145px;background:#FFFFFF;border:1px solid #EAECEF;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05);display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px;grid-column:1;grid-row:1}
 .tp-product-img.has-img{background:#FFFFFF;border:1px solid #EAECEF;padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05)}
@@ -210,12 +210,14 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-guide-card h3{font-size:1.08rem;color:var(--tp-ink);margin:0 0 8px}
 .tp-guide-card p{color:var(--tp-grey);font-size:.95rem;margin:0}
 .tp-guide-card code{font-family:inherit;font-weight:700;color:var(--tp-ink);background:var(--tp-soft);padding:2px 6px;border-radius:4px;font-size:.92em}
-.tp-faq details{background:#fff;border:1px solid var(--tp-line);border-radius:8px;padding:0;margin-bottom:12px}
-.tp-faq summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none;position:relative;padding-right:48px}
+.tp-section:has(.tp-faq) h2{font-size:30.4px;font-weight:800}
+.tp-faq{border:0;background:transparent;display:flex;flex-direction:column;gap:10px}
+.tp-faq details{background:rgb(255,255,255);border:1px solid rgb(226,226,226);border-radius:8px;padding:0;margin:0}
+.tp-faq summary{cursor:pointer;padding:16px 20px;font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;font-style:normal;line-height:24px;color:rgb(0,0,0);list-style:none;position:relative;padding-right:48px}
 .tp-faq summary::-webkit-details-marker{display:none}
-.tp-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--tp-red);font-weight:700}
-.tp-faq details[open] summary:after{content:"\2212"}
-.tp-faq details p{padding:0 20px 18px;color:var(--tp-grey);margin:0}
+.tp-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--tp-red);font-weight:400}
+.tp-faq details[open] summary:after{content:"×"}
+.tp-faq details p{padding:16px 20px 18px;border-top:1px solid rgb(226,226,226);font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15.04px;font-weight:400;font-style:normal;line-height:22.56px;color:rgb(74,74,74);margin:0}
 .tp-band{background:var(--tp-red);color:#fff;padding:48px 0}
 .tp-band h2{color:#fff;margin-bottom:8px;font-size:clamp(1.5rem,3vw,2rem)}
 .tp-main .tp-band .tp-btn-ghost{border-color:#fff;color:#fff}
@@ -298,41 +300,28 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
       <article class="tp-guide-card">
         <div class="tp-guide-top">
           <span class="tp-guide-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 3v18M3 12h18"/>
-            </svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15V7h11v8H2z"/><path d="M13 10h4l3 3v2h-7v-5z"/><circle cx="5.5" cy="17" r="2"/><circle cx="10.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg>
           </span>
-          <span class="tp-guide-kicker">Axle Matching</span>
+          <h3>Steer vs drive vs trailer</h3>
         </div>
-        <h3>Steer vs drive vs trailer</h3>
         <p><strong>Steer</strong> uses straight ribs for directional stability and even shoulder wear; <strong>Drive</strong> uses closed-shoulder or block treads for torque and wet braking; <strong>Trailer</strong> uses free-rolling ribs built to resist scrub and flat-spotting.</p>
       </article>
       <article class="tp-guide-card">
         <div class="tp-guide-top">
           <span class="tp-guide-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <path d="M9 12l2 2 4-4"/>
-            </svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="5"/><circle cx="8" cy="12" r="2"/><circle cx="16.5" cy="12" r="4.5"/><circle cx="16.5" cy="12" r="1.5"/></svg>
           </span>
-          <span class="tp-guide-kicker">Size Selection</span>
+          <h3>11R22.5 vs 295/80R22.5</h3>
         </div>
-        <h3>11R22.5 vs 295/80R22.5</h3>
         <p><code>11R22.5</code> is the workhorse for American and Japanese prime movers and trailers; <code>295/80R22.5</code> offers higher load capacity (152/148) and a lower profile for European prime movers and heavy steer axles.</p>
       </article>
       <article class="tp-guide-card">
         <div class="tp-guide-top">
           <span class="tp-guide-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 14l4-4"/>
-              <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
-              <circle cx="12" cy="14" r="1.5"/>
-            </svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M21 3v5h-5"/><path d="M12 7v5l3 2"/></svg>
           </span>
-          <span class="tp-guide-kicker">Casing &amp; Speed</span>
+          <h3>Load, speed &amp; retreadability</h3>
         </div>
-        <h3>Load, speed &amp; retreadability</h3>
         <p>Match speed symbols (<code>L</code> = 120 km/h, <code>M</code> = 130 km/h) to highway speeds. Triangle TBR casings are engineered for retreading, subject to retreader inspection.</p>
       </article>
     </div>
@@ -638,7 +627,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
     <div class="tp-head">
       <h2>Frequently Asked Questions</h2>
     </div>
-    <div class="tp-faq">
+    <div class="tp-faq" style="max-width:768px;margin-left:auto;margin-right:auto">
       <details>
         <summary>What is the difference between 11R22.5 and 295/80R22.5 truck tyres?</summary>
         <p><strong>11R22.5</strong> is the standard Australian linehaul size for American and Japanese prime movers and trailers. <strong>295/80R22.5</strong> has a lower profile and higher load index (152/148) suited to European prime movers and heavy 7.0t+ steer axles.</p>

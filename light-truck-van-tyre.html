@@ -511,18 +511,7 @@
       align-items: start
     }
 
-    .tp-product .tp-tag {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .5px;
-      text-transform: uppercase;
-      color: #D62839;
-      background: transparent;
-      padding: 0;
-      margin-bottom: 4px;
-      border-radius: 0
-    }
+    .tp-product .tp-tag{display:none}
 
     .tp-product h3 {
       font-size: 17px;
@@ -889,47 +878,14 @@
       font-size: .92em
     }
 
-    .tp-faq details {
-      background: #fff;
-      border: 1px solid var(--tp-line);
-      border-radius: 8px;
-      padding: 0;
-      margin-bottom: 12px
-    }
-
-    .tp-faq summary {
-      cursor: pointer;
-      padding: 16px 20px;
-      font-weight: 700;
-      list-style: none;
-      position: relative;
-      padding-right: 48px
-    }
-
-    .tp-faq summary::-webkit-details-marker {
-      display: none
-    }
-
-    .tp-faq summary:after {
-      content: "+";
-      position: absolute;
-      right: 20px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 1.4rem;
-      color: var(--tp-red);
-      font-weight: 700
-    }
-
-    .tp-faq details[open] summary:after {
-      content: "\2212"
-    }
-
-    .tp-faq details p {
-      padding: 0 20px 18px;
-      color: var(--tp-grey);
-      margin: 0
-    }
+    .tp-section:has(.tp-faq) h2{font-size:30.4px;font-weight:800}
+.tp-faq{border:0;background:transparent;display:flex;flex-direction:column;gap:10px}
+.tp-faq details{background:rgb(255,255,255);border:1px solid rgb(226,226,226);border-radius:8px;padding:0;margin:0}
+.tp-faq summary{cursor:pointer;padding:16px 20px;font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;font-style:normal;line-height:24px;color:rgb(0,0,0);list-style:none;position:relative;padding-right:48px}
+.tp-faq summary::-webkit-details-marker{display:none}
+.tp-faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--tp-red);font-weight:400}
+.tp-faq details[open] summary:after{content:"×"}
+.tp-faq details p{padding:16px 20px 18px;border-top:1px solid rgb(226,226,226);font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15.04px;font-weight:400;font-style:normal;line-height:22.56px;color:rgb(74,74,74);margin:0}
 
     .tp-band {
       background: var(--tp-red);
@@ -1127,43 +1083,30 @@
             <article class="tp-guide-card">
               <div class="tp-guide-top">
                 <span class="tp-guide-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="9" />
-                    <path d="M12 7v5l3 2" />
-                  </svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
                 </span>
-              </div>
-              <h3>Tube vs tubeless</h3>
+            <h3>Tube vs tubeless</h3>
+          </div>
               <p>Tubeless tyres (TRA02, TR656) suit modern vans and utes. Tube tyres (TR668, TR690, TR608) suit older
                 bias-ply rims on light trucks such as Canter and Dyna.</p>
             </article>
             <article class="tp-guide-card">
               <div class="tp-guide-top">
                 <span class="tp-guide-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                    <path d="M9 12l2 2 4-4" />
-                  </svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L3 8l9 5 9-5-9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></svg>
                 </span>
-              </div>
-              <h3>Ply rating guide</h3>
+            <h3>Ply rating guide</h3>
+          </div>
               <p><strong>10PR</strong> suits lighter loads, <strong>12PR</strong> suits vans, <strong>14PR</strong>
                 suits most light trucks, and <strong>16PR</strong> suits heavier Canter and NPR variants.</p>
             </article>
             <article class="tp-guide-card">
               <div class="tp-guide-top">
                 <span class="tp-guide-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 14l4-4" />
-                    <path d="M3.34 19a10 10 0 1 1 17.32 0" />
-                    <circle cx="12" cy="14" r="1.5" />
-                  </svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 7v4M11 7v2.5M15 7v4M19 7v2.5"/></svg>
                 </span>
-              </div>
-              <h3>Reading the size</h3>
+            <h3>Reading the size</h3>
+          </div>
               <p><code>7.50R16</code> is a 7.50-inch width, R for radial, on a 16-inch rim. <code>205/85R16</code> is a
                 205 mm width, 85 aspect ratio, R for radial, on a 16-inch rim.</p>
             </article>
@@ -1678,7 +1621,7 @@
           <div class="tp-head">
             <h2>Frequently asked questions</h2>
           </div>
-          <div class="tp-faq" style="max-width:860px;margin-left:auto;margin-right:auto">
+          <div class="tp-faq" style="max-width:768px;margin-left:auto;margin-right:auto">
             <details open>
               <summary>What tyre fits a Toyota HiLux?</summary>
               <p>Toyota HiLux is most commonly fitted with ST235/85R16 (14PR, TR656) or 205/85R16 (12PR, TRA02) tyres.
