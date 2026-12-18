@@ -151,44 +151,49 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-card li{margin-bottom:6px}
 .tp-tag{display:inline-block;align-self:flex-start;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#f3f4f6;color:var(--tp-ink);padding:6px 12px;border-radius:4px;margin-bottom:12px;line-height:1.2}
 #range{background:#FFFFFF}
-.tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:12px;padding:20px;color:#1A1D20;display:grid;grid-template-columns:145px 1fr;grid-template-rows:auto auto 1fr;gap:16px;align-items:start}
-.tp-product .tp-tag{display:none!important}
-.tp-product h3{font-size:17px;line-height:1.3;color:#1A1D20;margin:0 0 6px;font-weight:700}
-.tp-product-img{position:relative;overflow:hidden;width:145px;height:145px;background:#FFFFFF;border:1px solid #EAECEF;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05);display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px;grid-column:1;grid-row:1}
+#range .tp-grid-2{grid-template-columns:1fr;gap:24px}
+.tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:16px;box-shadow:0 2px 10px rgba(16,24,40,.04);overflow:hidden;padding:0;color:#1A1D20;display:flex;flex-direction:column}
+.tp-product-overview{padding:20px;border-bottom:1px solid #E5E9EF;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.tp-product-top{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tp-product-img{position:relative;overflow:hidden;width:100%;height:210px;flex-shrink:0;background:#FFFFFF;border:1px solid #EAECEF;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05);display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px}
 .tp-product-img.has-img{background:#FFFFFF;border:1px solid #EAECEF;padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05)}
 .tp-product-img--placeholder{background:#F7F8FA}
 .tp-product-img--placeholder span{font-weight:800;color:#20242B;font-size:15px;line-height:1.25;text-align:center}
 .tp-product-img img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;display:block;border:0;margin:0 auto}
-.tp-product-split{display:contents}
-.tp-product-info{grid-column:2;grid-row:1}
-.tp-product-info p{color:#5A626A;font-size:13px;line-height:1.5;margin:0}
-.tp-fitment-box{background:#F5F7FA;border:0;border-radius:8px;padding:14px 16px;grid-column:1 / -1;grid-row:2;margin-top:2px}
-.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 10px}
-.tp-fitment-title svg{width:18px;height:18px;flex-shrink:0;color:#1A1D20}
-.tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem 1.25rem;color:#111827;font-size:14px;font-weight:500;line-height:1.4}
-.tp-card ul.tp-fitment-list li{margin:0;padding:6px 0;border-top:1px solid #E9ECEF;border-radius:0;display:flex;justify-content:flex-start;align-items:baseline;gap:.5rem;transition:background .15s,color .15s}
-.tp-card ul.tp-fitment-list li:nth-child(-n+2){border-top:0;padding-top:2px}
-.tp-card ul.tp-fitment-list li strong{color:#374151;font-weight:600;flex-shrink:0}
-.tp-product-actions{margin-top:auto;align-self:end;display:grid;grid-template-columns:1fr 1fr;gap:12px;grid-column:1 / -1;grid-row:3}
+.tp-product-info{flex:1;min-width:0}
+.tp-product h3{font-size:18px;line-height:1.3;color:#1A1D20;margin:0 0 8px;font-weight:700}
+.tp-product-info p{color:#5A626A;font-size:13.5px;line-height:1.5;margin:0}
+.tp-spec-strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tp-spec-strip span{display:inline-flex;align-items:center;padding:4px 9px;background:#F3F4F6;border:1px solid #E5E7EB;border-radius:6px;font-size:12px;font-weight:600;color:#374151;line-height:1.2}
+.tp-product-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .tp-product-actions .tp-btn{width:100%;padding:10px 14px;font-size:.9rem;min-height:46px;border-radius:6px}
 .tp-product-actions .tp-btn-primary{background:#e2334a;color:#FFFFFF}
 .tp-product-actions .tp-btn-primary:hover{background:#c9253b}
 .tp-product-actions .tp-btn-ghost{background:#FFFFFF;border:1px solid #D1D5DB;color:#1A1D20}
 .tp-product-actions .tp-btn-ghost:hover{background:#F5F7FA;border-color:#9CA3AF;color:#1A1D20}
-@media (min-width:1024px){
-  #range .tp-grid-2{gap:32px}
+.tp-fitment-col{padding:20px;display:flex;flex-direction:column}
+.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 10px}
+.tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}
+.tp-card ul.tp-fitment-list li{margin:0;padding:10px 0;border-bottom:1px solid #E9ECEF;border-radius:0;display:flex;flex-direction:column;gap:2px}
+.tp-card ul.tp-fitment-list li:last-child{border-bottom:0}
+.tp-card ul.tp-fitment-list li strong{color:#111827;font-size:14px;font-weight:700;line-height:1.35}
+.tp-card ul.tp-fitment-list li span{color:#6B7280;font-size:13px;font-weight:400;line-height:1.4}
+.tp-fitment-more{margin-top:auto;padding-top:14px;text-align:center}
+.tp-fitment-more button,.tp-fitment-more a{background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:700;color:#e2334a;text-decoration:none}
+.tp-fitment-more button:hover,.tp-fitment-more a:hover{text-decoration:underline}
+@media (max-width:899px){
+  .tp-fitment-col:not(.is-expanded) ul.tp-fitment-list li:nth-child(n+4){display:none}
 }
-@media (max-width:1023px) and (min-width:768px){
-  .tp-product{padding:16px;grid-template-columns:110px 1fr}
-  .tp-product-img,.tp-product-img.has-img{width:110px;height:110px}
+@media (min-width:560px){
+  .tp-product-top{flex-direction:row;gap:20px}
+  .tp-product-img,.tp-product-img.has-img{width:165px;height:165px;padding:8px}
 }
-@media (max-width:559px){
-  .tp-product{grid-template-columns:1fr;grid-template-rows:auto}
-  .tp-product-img,.tp-product-img.has-img{width:130px;height:130px}
-  .tp-product-img,.tp-product-info{grid-column:1;grid-row:auto}
-  .tp-fitment-box,.tp-product-actions{grid-row:auto}
-  .tp-card ul.tp-fitment-list{grid-template-columns:1fr}
-  .tp-card ul.tp-fitment-list li:nth-child(2){border-top:1px solid #E9ECEF;padding-top:6px}
+@media (min-width:900px){
+  .tp-product{display:grid;grid-template-columns:54% 46%}
+  .tp-product-overview{padding:24px;border-right:1px solid #E5E9EF;border-bottom:0}
+  .tp-product-img,.tp-product-img.has-img{width:180px;height:180px}
+  .tp-fitment-col{padding:24px}
+  .tp-fitment-more{display:none}
 }
 @media (max-width:420px){
   .tp-product-actions{grid-template-columns:1fr}
@@ -338,242 +343,272 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
     <div class="tp-grid-2">
 
       <article class="tp-card tp-product" id="11r22-5-steer" data-fitment="11r22.5 steer kenworth t610 k200 mack trident volvo fm isuzu giga hino 700">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-tr668-tubeless-148-145l.png" alt="Triangle 11R22.5 Highway Steer (16PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; STEER &middot; 16PR &middot; 146/143M &middot; 8.25" RIM</span>
-            <h3>Triangle 11R22.5 Highway Steer (16PR)</h3>
-            <p>Straight-rib highway steer tread engineered for directional stability, low rolling resistance, and even shoulder wear on long interstate runs.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-tr668-tubeless-148-145l.png" alt="Triangle 11R22.5 Highway Steer (16PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 11R22.5 Highway Steer (16PR)</h3>
+              <p>Straight-rib highway steer tread engineered for directional stability, low rolling resistance, and even shoulder wear on long interstate runs.</p>
+              <div class="tp-spec-strip"><span>16PR</span><span>146/143M</span><span>Steer</span><span>8.25" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Kenworth:</strong> T610, K200, T410</li>
-              <li><strong>Mack:</strong> Trident, Anthem</li>
-              <li><strong>Volvo:</strong> FM</li>
-              <li><strong>Isuzu / Hino:</strong> Giga, 700 Series</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Highway Steer (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Highway Steer (16PR)" data-quote-size="11R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Kenworth</strong><span>T610, K200, T410</span></li>
+            <li><strong>Mack</strong><span>Trident, Anthem</span></li>
+            <li><strong>Volvo</strong><span>FM</span></li>
+            <li><strong>Isuzu / Hino</strong><span>Giga, 700 Series</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="11r22-5-drive" data-fitment="11r22.5 drive kenworth mack western star volvo isuzu giga">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-trd05-tubeless-146-143m.png" alt="Triangle 11R22.5 Linehaul Drive (16PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; DRIVE &middot; 16PR &middot; 146/143L/M &middot; 8.25" RIM</span>
-            <h3>Triangle 11R22.5 Linehaul Drive (16PR)</h3>
-            <p>Closed-shoulder block drive pattern delivering high torque traction, wet braking grip, and extended tread life on sealed highways.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-trd05-tubeless-146-143m.png" alt="Triangle 11R22.5 Linehaul Drive (16PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 11R22.5 Linehaul Drive (16PR)</h3>
+              <p>Closed-shoulder block drive pattern delivering high torque traction, wet braking grip, and extended tread life on sealed highways.</p>
+              <div class="tp-spec-strip"><span>16PR</span><span>146/143L/M</span><span>Drive</span><span>8.25" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Kenworth:</strong> T610, T909, K200</li>
-              <li><strong>Mack:</strong> Super-Liner, Trident</li>
-              <li><strong>Western Star:</strong> 4800, 4900</li>
-              <li><strong>Volvo / Isuzu:</strong> FM, Giga</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Linehaul Drive (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Linehaul Drive (16PR)" data-quote-size="11R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Kenworth</strong><span>T610, T909, K200</span></li>
+            <li><strong>Mack</strong><span>Super-Liner, Trident</span></li>
+            <li><strong>Western Star</strong><span>4800, 4900</span></li>
+            <li><strong>Volvo / Isuzu</strong><span>FM, Giga</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="11r22-5-trailer" data-fitment="11r22.5 trailer all-position freighter krueger vawdrey maxitrans barker b-double road train">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-tr685-tubeless-148-145m.png" alt="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; TRAILER / ALL-POS &middot; 16PR &middot; 146/143L/M &middot; 8.25" RIM</span>
-            <h3>Triangle 11R22.5 Trailer &amp; All-Position (16PR)</h3>
-            <p>Free-rolling multi-rib casing formulated to resist lateral scrub, shoulder wear, and flat-spotting across multi-axle highway trailers.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-11r22-5-16pr-tr685-tubeless-148-145m.png" alt="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 11R22.5 Trailer &amp; All-Position (16PR)</h3>
+              <p>Free-rolling multi-rib casing formulated to resist lateral scrub, shoulder wear, and flat-spotting across multi-axle highway trailers.</p>
+              <div class="tp-spec-strip"><span>16PR</span><span>146/143L/M</span><span>Trailer / All-Pos</span><span>8.25" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Freighter:</strong> Tautliner, Flat-top</li>
-              <li><strong>Krueger:</strong> Skeletal, Curtainsider</li>
-              <li><strong>Vawdrey:</strong> B-Double, Refrigerated</li>
-              <li><strong>Barker:</strong> Road Train, Tipper</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" data-quote-size="11R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Freighter</strong><span>Tautliner, Flat-top</span></li>
+            <li><strong>Krueger</strong><span>Skeletal, Curtainsider</span></li>
+            <li><strong>Vawdrey</strong><span>B-Double, Refrigerated</span></li>
+            <li><strong>Barker</strong><span>Road Train, Tipper</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="295-80r22-5-steer" data-fitment="295/80r22.5 steer volvo fh fh16 scania r s mercedes actros daf xf kenworth">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-295-80r22-5-16pr-trs02-tubeless-152-148m.png" alt="Triangle 295/80R22.5 Heavy Highway Steer" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; STEER &middot; 16PR/18PR &middot; 152/148M &middot; 9.00" RIM</span>
-            <h3>Triangle 295/80R22.5 Heavy Highway Steer</h3>
-            <p>High-load low-profile highway steer radial built for 7.0t+ steer axles, offering precise tracking and cool-running durability.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-295-80r22-5-16pr-trs02-tubeless-152-148m.png" alt="Triangle 295/80R22.5 Heavy Highway Steer" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 295/80R22.5 Heavy Highway Steer</h3>
+              <p>High-load low-profile highway steer radial built for 7.0t+ steer axles, offering precise tracking and cool-running durability.</p>
+              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148M</span><span>Steer</span><span>9.00" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Volvo:</strong> FH, FH16</li>
-              <li><strong>Scania:</strong> R-Series, S-Series</li>
-              <li><strong>Mercedes:</strong> Actros</li>
-              <li><strong>DAF / Kenworth:</strong> XF, Heavy Steer</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Heavy Highway Steer" data-quote-size="295/80R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Heavy Highway Steer" data-quote-size="295/80R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Volvo</strong><span>FH, FH16</span></li>
+            <li><strong>Scania</strong><span>R-Series, S-Series</span></li>
+            <li><strong>Mercedes</strong><span>Actros</span></li>
+            <li><strong>DAF / Kenworth</strong><span>XF, Heavy Steer</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="295-80r22-5-drive" data-fitment="295/80r22.5 drive volvo fh scania r-series actros iveco s-way">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-295-80r22-5-18pr-trs03-tubeless-152-149l.png" alt="Triangle 295/80R22.5 Linehaul Drive" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; DRIVE &middot; 16PR/18PR &middot; 152/148M &middot; 9.00" RIM</span>
-            <h3>Triangle 295/80R22.5 Linehaul Drive</h3>
-            <p>Long-haul drive pattern with deep siped blocks for sustained highway traction, low heat buildup, and high-kilometre wear life.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-295-80r22-5-18pr-trs03-tubeless-152-149l.png" alt="Triangle 295/80R22.5 Linehaul Drive" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 295/80R22.5 Linehaul Drive</h3>
+              <p>Long-haul drive pattern with deep siped blocks for sustained highway traction, low heat buildup, and high-kilometre wear life.</p>
+              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148M</span><span>Drive</span><span>9.00" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Volvo:</strong> FH, FH16</li>
-              <li><strong>Scania:</strong> R-Series, G-Series</li>
-              <li><strong>Mercedes:</strong> Actros</li>
-              <li><strong>Iveco / DAF:</strong> S-Way, XF</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Linehaul Drive" data-quote-size="295/80R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Linehaul Drive" data-quote-size="295/80R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Volvo</strong><span>FH, FH16</span></li>
+            <li><strong>Scania</strong><span>R-Series, G-Series</span></li>
+            <li><strong>Mercedes</strong><span>Actros</span></li>
+            <li><strong>Iveco / DAF</strong><span>S-Way, XF</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="385-65r22-5-super-single" data-fitment="385/65r22.5 super single wide-base steer trailer pbs skeletal volvo scania">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-385-65r22-5-20pr-trt02-tubeless-eu-160j-158l.png" alt="Triangle 385/65R22.5 Super Single (20PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; STEER / TRAILER &middot; 20PR &middot; 160K/158L &middot; 11.75" RIM</span>
-            <h3>Triangle 385/65R22.5 Super Single (20PR)</h3>
-            <p>Wide-base 20PR highway casing engineered for high steer axle loads and wide-single trailer setups with reinforced shoulder ribs.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-385-65r22-5-20pr-trt02-tubeless-eu-160j-158l.png" alt="Triangle 385/65R22.5 Super Single (20PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 385/65R22.5 Super Single (20PR)</h3>
+              <p>Wide-base 20PR highway casing engineered for high steer axle loads and wide-single trailer setups with reinforced shoulder ribs.</p>
+              <div class="tp-spec-strip"><span>20PR</span><span>160K/158L</span><span>Steer / Trailer</span><span>11.75" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Volvo / Scania:</strong> Heavy Steer (PBS)</li>
-              <li><strong>MaxiTRANS:</strong> PBS Trailers</li>
-              <li><strong>Freighter:</strong> Skeletal Trailers</li>
-              <li><strong>Krueger:</strong> European Trailers</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 385/65R22.5 Super Single (20PR)" data-quote-size="385/65R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 385/65R22.5 Super Single (20PR)" data-quote-size="385/65R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Volvo / Scania</strong><span>Heavy Steer (PBS)</span></li>
+            <li><strong>MaxiTRANS</strong><span>PBS Trailers</span></li>
+            <li><strong>Freighter</strong><span>Skeletal Trailers</span></li>
+            <li><strong>Krueger</strong><span>European Trailers</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="12r22-5-all-pos" data-fitment="12r22.5 all-position drive heavy regional linehaul tipper kenworth mack western star">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-12r22-5-18pr-tr663-tubeless-eu3pmsf-152-149k.png" alt="Triangle 12R22.5 Heavy Linehaul" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; ALL-POS / DRIVE &middot; 16PR/18PR &middot; 152/148L &middot; 9.00" RIM</span>
-            <h3>Triangle 12R22.5 Heavy Linehaul</h3>
-            <p>Reinforced high-capacity radial designed for heavy regional haulage, mixed sealed/unsealed roads, and high-axle-load tipper combinations.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-12r22-5-18pr-tr663-tubeless-eu3pmsf-152-149k.png" alt="Triangle 12R22.5 Heavy Linehaul" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 12R22.5 Heavy Linehaul</h3>
+              <p>Reinforced high-capacity radial designed for heavy regional haulage, mixed sealed/unsealed roads, and high-axle-load tipper combinations.</p>
+              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148L</span><span>All-Pos / Drive</span><span>9.00" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Kenworth:</strong> T909, C509</li>
-              <li><strong>Mack:</strong> Titan, Super-Liner</li>
-              <li><strong>Western Star:</strong> 4900, 6900</li>
-              <li><strong>Barker:</strong> Heavy Tippers</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 12R22.5 Heavy Linehaul" data-quote-size="12R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 12R22.5 Heavy Linehaul" data-quote-size="12R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Kenworth</strong><span>T909, C509</span></li>
+            <li><strong>Mack</strong><span>Titan, Super-Liner</span></li>
+            <li><strong>Western Star</strong><span>4900, 6900</span></li>
+            <li><strong>Barker</strong><span>Heavy Tippers</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="275-70r22-5-trailer" data-fitment="275/70r22.5 trailer low-profile tautliner refrigerated van freighter vawdrey">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-275-70r22-5-16pr-tr656-tubeless-eu-148-145l.png" alt="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; TRAILER / ALL-POS &middot; 16PR &middot; 148/145J/L &middot; 8.25" RIM</span>
-            <h3>Triangle 275/70R22.5 Low-Profile Trailer (16PR)</h3>
-            <p>Low-profile 22.5-inch radial providing reduced deck height, lateral stability, and scrub resistance on multi-axle highway trailers.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-275-70r22-5-16pr-tr656-tubeless-eu-148-145l.png" alt="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 275/70R22.5 Low-Profile Trailer (16PR)</h3>
+              <p>Low-profile 22.5-inch radial providing reduced deck height, lateral stability, and scrub resistance on multi-axle highway trailers.</p>
+              <div class="tp-spec-strip"><span>16PR</span><span>148/145J/L</span><span>Trailer / All-Pos</span><span>8.25" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>MaxiTRANS:</strong> Low-Deck Tautliner</li>
-              <li><strong>Vawdrey:</strong> Refrigerated Van</li>
-              <li><strong>Freighter:</strong> Drop-Deck</li>
-              <li><strong>Krueger:</strong> High-Cube Trailer</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" data-quote-size="275/70R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" data-quote-size="275/70R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>MaxiTRANS</strong><span>Low-Deck Tautliner</span></li>
+            <li><strong>Vawdrey</strong><span>Refrigerated Van</span></li>
+            <li><strong>Freighter</strong><span>Drop-Deck</span></li>
+            <li><strong>Krueger</strong><span>High-Cube Trailer</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="265-70r19-5-trailer" data-fitment="265/70r19.5 trailer mezzanine drop-deck low-loader">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-265-70r19-5-18pr-tr675-tubeless-eu-143-141j.png" alt="Triangle 265/70R19.5 Heavy Trailer" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; TRAILER &middot; 16PR/18PR &middot; 143/141J &middot; 7.50" RIM</span>
-            <h3>Triangle 265/70R19.5 Heavy Trailer</h3>
-            <p>High-load 19.5-inch trailer radial built for heavy axle weights, low-deck clearance, and continuous interstate linehaul duties.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-265-70r19-5-18pr-tr675-tubeless-eu-143-141j.png" alt="Triangle 265/70R19.5 Heavy Trailer" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 265/70R19.5 Heavy Trailer</h3>
+              <p>High-load 19.5-inch trailer radial built for heavy axle weights, low-deck clearance, and continuous interstate linehaul duties.</p>
+              <div class="tp-spec-strip"><span>16PR/18PR</span><span>143/141J</span><span>Trailer</span><span>7.50" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>MaxiTRANS:</strong> Mezzanine Deck</li>
-              <li><strong>Freighter:</strong> Drop-Deck</li>
-              <li><strong>Drake / Lusty:</strong> Low-Loader</li>
-              <li><strong>Vawdrey:</strong> Double-Deck</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 265/70R19.5 Heavy Trailer" data-quote-size="265/70R19.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 265/70R19.5 Heavy Trailer" data-quote-size="265/70R19.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>MaxiTRANS</strong><span>Mezzanine Deck</span></li>
+            <li><strong>Freighter</strong><span>Drop-Deck</span></li>
+            <li><strong>Drake / Lusty</strong><span>Low-Loader</span></li>
+            <li><strong>Vawdrey</strong><span>Double-Deck</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" id="255-70r22-5-trailer" data-fitment="255/70r22.5 trailer car-carrier low-deck">
-        <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-255-70r22-5-16pr-tr656-tubeless-eu-140-137m.png" alt="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" loading="lazy" /></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; TRAILER &middot; 16PR &middot; 140/137M &middot; 7.50" RIM</span>
-            <h3>Triangle 255/70R22.5 Low-Deck Trailer (16PR)</h3>
-            <p>Compact-diameter 22.5-inch radial offering highway speed capability, even wear, and maximum cargo height clearance.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="prime_mover_images/triangle-255-70r22-5-16pr-tr656-tubeless-eu-140-137m.png" alt="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" loading="lazy" /></div>
+            <div class="tp-product-info">
+              <h3>Triangle 255/70R22.5 Low-Deck Trailer (16PR)</h3>
+              <p>Compact-diameter 22.5-inch radial offering highway speed capability, even wear, and maximum cargo height clearance.</p>
+              <div class="tp-spec-strip"><span>16PR</span><span>140/137M</span><span>Trailer</span><span>7.50" Rim</span></div>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h14v10H1z"/><path d="M15 9h4l3 3.5V16h-7V9z"/><circle cx="5.5" cy="17.5" r="2"/><circle cx="11.5" cy="17.5" r="2"/><circle cx="18.5" cy="17.5" r="2"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li><strong>Car Carriers:</strong> Multi-Deck</li>
-              <li><strong>Freighter:</strong> Low-Height Van</li>
-              <li><strong>Krueger:</strong> Low-Deck</li>
-              <li><strong>Vawdrey:</strong> Express Linehaul</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" data-quote-size="255/70R22.5">Request a Quote &rarr;</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" data-quote-size="255/70R22.5">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Car Carriers</strong><span>Multi-Deck</span></li>
+            <li><strong>Freighter</strong><span>Low-Height Van</span></li>
+            <li><strong>Krueger</strong><span>Low-Deck</span></li>
+            <li><strong>Vawdrey</strong><span>Express Linehaul</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
@@ -673,6 +708,25 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 
 
 </div>
+<script>
+  (function () {
+    document.querySelectorAll('.tp-fitment-col').forEach(function (col) {
+      var rows = col.querySelectorAll('ul.tp-fitment-list li');
+      var wrap = col.querySelector('.tp-fitment-more');
+      var btn = wrap && wrap.querySelector('button');
+      if (!wrap || !btn) return;
+      if (rows.length <= 3) {
+        wrap.style.display = 'none';
+        return;
+      }
+      btn.addEventListener('click', function () {
+        var expanded = col.classList.toggle('is-expanded');
+        btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+      });
+    });
+  })();
+</script>
 <script defer src="../assets/jbi/alpine.min.js"></script>
 </body>
 </html>
