@@ -493,261 +493,54 @@
       line-height: 1.2
     }
 
-    #range {
-      background: #FFFFFF
-    }
-
-
-    .tp-product {
-      background: #FFFFFF;
-      border: 1px solid #E5E9EF;
-      border-radius: 12px;
-      padding: 20px;
-      color: #1A1D20;
-      display: grid;
-      grid-template-columns: 145px 1fr;
-      grid-template-rows: auto auto 1fr;
-      gap: 16px;
-      align-items: start
-    }
-
-    .tp-product .tp-tag{display:none}
-
-    .tp-product h3 {
-      font-size: 17px;
-      line-height: 1.3;
-      color: #1A1D20;
-      margin: 0 0 6px;
-      font-weight: 700
-    }
-
-    .tp-product-img {
-      position: relative;
-      overflow: hidden;
-      width: 145px;
-      height: 145px;
-      background: #FFFFFF;
-      border: 1px solid #EAECEF;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(16, 24, 40, .05);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #667085;
-      font-size: .85rem;
-      margin-bottom: 0;
-      text-align: center;
-      padding: 12px;
-      grid-column: 1;
-      grid-row: 1
-    }
-
-    .tp-product-img.has-img {
-      background: #FFFFFF;
-      border: 1px solid #EAECEF;
-      padding: 12px;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(16, 24, 40, .05)
-    }
-
-    .tp-product-img img {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: 100%;
-      object-fit: contain;
-      display: block;
-      border: 0;
-      margin: 0 auto
-    }
-
-    .tp-product-split {
-      display: contents
-    }
-
-    .tp-product-info {
-      grid-column: 2;
-      grid-row: 1
-    }
-
-    .tp-product-info p {
-      color: #5A626A;
-      font-size: 13px;
-      line-height: 1.5;
-      margin: 0
-    }
-
-    .tp-fitment-box {
-      background: #F5F7FA;
-      border: 0;
-      border-radius: 8px;
-      padding: 14px 16px;
-      grid-column: 1 / -1;
-      grid-row: 2;
-      margin-top: 2px
-    }
-
-    .tp-fitment-title,
-    h3.tp-fitment-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0;
-      text-transform: none;
-      color: #1A1D20;
-      margin: 0 0 8px
-    }
-
-    .tp-fitment-title svg {
-      width: 18px;
-      height: 18px;
-      flex-shrink: 0;
-      color: #1A1D20
-    }
-
-    .tp-card ul.tp-fitment-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      color: #111827;
-      font-size: 14px;
-      font-weight: 500;
-      line-height: 1.4
-    }
-
-    .tp-card ul.tp-fitment-list li {
-      margin: 0;
-      padding: 9px 0;
-      border-top: 1px solid #E9ECEF;
-      border-radius: 0;
-      display: flex;
-      justify-content: flex-start;
-      align-items: baseline;
-      gap: 0.75rem;
-      transition: background .15s, color .15s
-    }
-
-    .tp-card ul.tp-fitment-list li:first-child {
-      border-top: 0;
-      padding-top: 4px
-    }
-
-    .tp-card ul.tp-fitment-list li:last-child {
-      padding-bottom: 2px
-    }
-
-    .tp-card ul.tp-fitment-list li strong {
-      color: #374151;
-      font-weight: 600;
-      min-width: 85px;
-      flex-shrink: 0
-    }
-
-    .tp-card ul.tp-fitment-list li.is-match {
-      background: rgba(214, 40, 57, .08);
-      color: #1A1D20;
-      padding: 9px 8px;
-      border-radius: 6px
-    }
-
-    .tp-card ul.tp-fitment-list li.is-match strong {
-      color: #D62839
-    }
-
-    .tp-product-actions {
-      margin-top: auto;
-      align-self: end;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      grid-column: 1 / -1;
-      grid-row: 3
-    }
-
-    .tp-product-actions .tp-btn {
-      width: 100%;
-      padding: 10px 14px;
-      font-size: .9rem;
-      min-height: 46px;
-      border-radius: 6px
-    }
-
-    .tp-product-actions .tp-btn-primary {
-      background: #D62839;
-      color: #FFFFFF
-    }
-
-    .tp-product-actions .tp-btn-primary:hover {
-      background: #B81D2C
-    }
-
-    .tp-product-actions .tp-btn-ghost {
-      background: transparent;
-      border: 1px solid #D1D5DB;
-      color: #1A1D20
-    }
-
-    .tp-product-actions .tp-btn-ghost:hover {
-      background: #F5F7FA;
-      border-color: #9CA3AF;
-      color: #1A1D20
-    }
-
-    @media (min-width:1024px) {
-      #range .tp-grid-2 {
-        gap: 32px
-      }
-    }
-
-    @media (max-width:1023px) and (min-width:768px) {
-      .tp-product {
-        padding: 16px;
-        grid-template-columns: 110px 1fr
-      }
-
-      .tp-product-img,
-      .tp-product-img.has-img {
-        width: 110px;
-        height: 110px
-      }
-    }
-
-    @media (max-width:559px) {
-      .tp-product {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto
-      }
-
-      .tp-product-img,
-      .tp-product-img.has-img {
-        width: 130px;
-        height: 130px
-      }
-
-      .tp-product-img,
-      .tp-product-info {
-        grid-column: 1;
-        grid-row: auto
-      }
-
-      .tp-fitment-box,
-      .tp-product-actions {
-        grid-row: auto
-      }
-    }
-
-    @media (max-width:420px) {
-      .tp-product-actions {
-        grid-template-columns: 1fr
-      }
-    }
-
-    .tp-brand-grid {
+    #range{background:#FFFFFF}
+#range .tp-wrap{max-width:1200px}
+#range .tp-grid-2{grid-template-columns:1fr;gap:24px}
+.tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:16px;box-shadow:0 2px 10px rgba(16,24,40,.04);overflow:hidden;padding:0;color:#1A1D20;display:flex;flex-direction:column}
+.tp-product-overview{padding:18px;border-bottom:1px solid #E5E9EF;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.tp-product-top{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tp-product-img{position:relative;overflow:hidden;width:100%;height:190px;flex-shrink:0;background:#FFFFFF;border:1px solid rgba(229,231,235,.35);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px}
+.tp-product-img.has-img{background:#FFFFFF;border:1px solid rgba(229,231,235,.35);padding:12px;border-radius:8px}
+.tp-product-img--placeholder{background:#F7F8FA}
+.tp-product-img--placeholder span{font-weight:800;color:#20242B;font-size:15px;line-height:1.25;text-align:center}
+.tp-product-img img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;display:block;border:0;margin:0 auto}
+.tp-product-info{width:100%;min-width:0}
+.tp-product h3{font-size:25px;line-height:1.3;color:#1A1D20;margin:0 0 8px;font-weight:700}
+.tp-product-info p{color:#5A626A;font-size:13.5px;line-height:1.5;margin:0}
+.tp-product-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tp-product-actions .tp-btn{width:100%;padding:10px 10px;font-size:.84rem;min-height:44px;border-radius:6px;white-space:nowrap}
+.tp-product-actions .tp-btn-primary{background:#e2334a;color:#FFFFFF}
+.tp-product-actions .tp-btn-primary:hover{background:#c9253b}
+.tp-product-actions .tp-btn-ghost{background:#FFFFFF;border:1px solid #D1D5DB;color:#1A1D20}
+.tp-product-actions .tp-btn-ghost:hover{background:#F5F7FA;border-color:#9CA3AF;color:#1A1D20}
+.tp-fitment-col{padding:18px;display:flex;flex-direction:column}
+.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 8px}
+.tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}
+.tp-card ul.tp-fitment-list li{margin:0;padding:5px 0;border-bottom:1px solid #E5E7EB;border-radius:0;display:flex;flex-direction:column;gap:2px}
+.tp-card ul.tp-fitment-list li:last-child{border-bottom:0;padding-bottom:0}
+.tp-card ul.tp-fitment-list li strong{color:#111827;font-size:14px;font-weight:700;line-height:1.35}
+.tp-card ul.tp-fitment-list li span{color:#6B7280;font-size:13px;font-weight:400;line-height:1.4}
+.tp-fitment-more{margin-top:auto;padding-top:14px;text-align:center}
+.tp-fitment-more button,.tp-fitment-more a{background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:700;color:#e2334a;text-decoration:none}
+.tp-fitment-more button:hover,.tp-fitment-more a:hover{text-decoration:underline}
+@media (max-width:899px){
+  .tp-fitment-col:not(.is-expanded) ul.tp-fitment-list li:nth-child(n+4){display:none}
+}
+@media (min-width:560px){
+  .tp-product-top{flex-direction:row;gap:20px}
+  .tp-product-img,.tp-product-img.has-img{width:165px;height:165px;padding:8px}
+}
+@media (min-width:900px){
+  .tp-product{display:grid;grid-template-columns:54% 46%}
+  .tp-product-overview{padding:24px;border-right:1px solid #E5E9EF;border-bottom:0}
+  .tp-product-img,.tp-product-img.has-img{width:180px;height:180px}
+  .tp-fitment-col{padding:24px;padding-left:35px}
+  .tp-fitment-more{display:none}
+}
+@media (max-width:420px){
+  .tp-product-actions{grid-template-columns:1fr}
+}
+.tp-brand-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 16px
@@ -776,15 +569,7 @@
       line-height: 1.4
     }
 
-    .tp-brand-card li {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 8px 0;
-      border-bottom: 1px solid #f1f3f5;
-      margin-bottom: 0
-    }
+    .tp-brand-card li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:10px 0;border-bottom:1px solid #f1f3f5;margin-bottom:0}
 
     .tp-brand-card li:last-child {
       border-bottom: 0
@@ -1126,447 +911,327 @@
 
             <article class="tp-card tp-product" id="st235-85r16-tr656"
               data-fitment="st235/85r16 tr656 hilux 70–300 series, patrol gu, landcruiser 70-series, light 4wd commercial">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-st235-85r16-14pr-tr656-tubeless-129-125l.png"
                   alt="Triangle ST235/85R16 TR656 (14PR tubeless)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Featured · Tubeless · 14PR</span>
-                  <h3>Triangle ST235/85R16 TR656 (14PR tubeless)</h3>
-                  <p>Heavy-duty 14PR commercial radial built for unsealed tracks, regional site work, and high-load 4WD
+            <div class="tp-product-info">
+              <h3>Triangle ST235/85R16 TR656 (14PR tubeless)</h3>
+              <p>Heavy-duty 14PR commercial radial built for unsealed tracks, regional site work, and high-load 4WD
                     fleet durability.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Toyota:</strong> HiLux 70–300 series, Landcruiser 70-series</li>
-                    <li><strong>Nissan:</strong> Patrol GU</li>
-                    <li><strong>Other:</strong> Light 4WD commercial</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-st235-85r16-14pr-tr656-tubeless-129-125l.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire"
                   data-quote-model="Triangle ST235/85R16 TR656 (14PR tubeless)" data-quote-size="ST235/85R16">Request a
                   quote</a>
-              </div>
-            </article>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Toyota</strong><span>HiLux 70–300 series, Landcruiser 70-series</span></li>
+            <li><strong>Nissan</strong><span>Patrol GU</span></li>
+            <li><strong>Other</strong><span>Light 4WD commercial</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="205-85r16-tra02"
               data-fitment="205/85r16 tra02 toyota hiace (van), ford transit, light vans, hilux dual-cab">
-              <div class="tp-product-img has-img"><img src="lt_product_images/tra02_10.png"
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="lt_product_images/tra02_10.png"
                   alt="Triangle 205/85R16 TRA02 (12PR tubeless)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tubeless · 12PR</span>
-                  <h3>Triangle 205/85R16 TRA02 (12PR tubeless)</h3>
-                  <p>High-mileage 85-series commercial van tyre engineered for frequent stop-start urban delivery,
+            <div class="tp-product-info">
+              <h3>Triangle 205/85R16 TRA02 (12PR tubeless)</h3>
+              <p>High-mileage 85-series commercial van tyre engineered for frequent stop-start urban delivery,
                     wet-road stability, and kerb scuff resistance.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Toyota:</strong> HiAce (van), HiLux dual-cab</li>
-                    <li><strong>Ford:</strong> Transit</li>
-                    <li><strong>Other:</strong> Light vans</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-205-85r16-lt-12pr-tra02-tubeless-117-115l.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire"
                   data-quote-model="Triangle 205/85R16 TRA02 (12PR tubeless)" data-quote-size="205/85R16">Request a
                   quote</a>
-              </div>
-            </article>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Toyota</strong><span>HiAce (van), HiLux dual-cab</span></li>
+            <li><strong>Ford</strong><span>Transit</span></li>
+            <li><strong>Other</strong><span>Light vans</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="195-85r16-tra02"
               data-fitment="195/85r16 tra02 toyota hiace (van), mercedes sprinter, fiat ducato, light delivery vans">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-195-85r16-lt-12pr-tra02-tubeless-114-112l.png"
                   alt="Triangle 195/85R16 TRA02 (12PR tubeless)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tubeless · 12PR</span>
-                  <h3>Triangle 195/85R16 TRA02 (12PR tubeless)</h3>
-                  <p>Narrow-profile 12PR commercial radial designed for low rolling resistance, precise handling, and
+            <div class="tp-product-info">
+              <h3>Triangle 195/85R16 TRA02 (12PR tubeless)</h3>
+              <p>Narrow-profile 12PR commercial radial designed for low rolling resistance, precise handling, and
                     extended tread life on daily courier routes.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Toyota:</strong> HiAce (van)</li>
-                    <li><strong>Mercedes:</strong> Sprinter</li>
-                    <li><strong>Fiat:</strong> Ducato</li>
-                    <li><strong>Other:</strong> Light delivery vans</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-195-85r16-lt-12pr-tra02-tubeless-114-112l.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire"
                   data-quote-model="Triangle 195/85R16 TRA02 (12PR tubeless)" data-quote-size="195/85R16">Request a
                   quote</a>
-              </div>
-            </article>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Toyota</strong><span>HiAce (van)</span></li>
+            <li><strong>Mercedes</strong><span>Sprinter</span></li>
+            <li><strong>Fiat</strong><span>Ducato</span></li>
+            <li><strong>Other</strong><span>Light delivery vans</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="215-85r16-tra02"
               data-fitment="215/85r16 tra02 ford transit (heavy), ldv v80, larger light vans">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-215-85r16-lt-12pr-tra02-tubeless-120-118l.png"
                   alt="Triangle 215/85R16 TRA02 (12PR tubeless)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tubeless · 12PR</span>
-                  <h3>Triangle 215/85R16 TRA02 (12PR tubeless)</h3>
-                  <p>Wide-footprint 12PR commercial van tyre offering enhanced load stability, even tread wear, and
+            <div class="tp-product-info">
+              <h3>Triangle 215/85R16 TRA02 (12PR tubeless)</h3>
+              <p>Wide-footprint 12PR commercial van tyre offering enhanced load stability, even tread wear, and
                     dependable all-weather braking under heavier payloads.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Ford:</strong> Transit (heavy)</li>
-                    <li><strong>LDV:</strong> V80</li>
-                    <li><strong>Other:</strong> Larger light vans</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-215-85r16-lt-12pr-tra02-tubeless-120-118l.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire"
                   data-quote-model="Triangle 215/85R16 TRA02 (12PR tubeless)" data-quote-size="215/85R16">Request a
                   quote</a>
-              </div>
-            </article>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Ford</strong><span>Transit (heavy)</span></li>
+            <li><strong>LDV</strong><span>V80</span></li>
+            <li><strong>Other</strong><span>Larger light vans</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="7-50r16-tr690"
               data-fitment="7.50r16 tr690 hino 300, fuso canter, isuzu npr, toyota coaster minibus">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-7-50r16-lt-14pr-tr690-tube-tyre-122-118g.png"
                   alt="Triangle 7.50R16 TR690 (14PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Featured · Tube · 14PR</span>
-                  <h3>Triangle 7.50R16 TR690 (14PR tube)</h3>
-                  <p>All-position 14PR rib-pattern light truck tyre delivering smooth highway tracking, low noise, and
+            <div class="tp-product-info">
+              <h3>Triangle 7.50R16 TR690 (14PR tube)</h3>
+              <p>All-position 14PR rib-pattern light truck tyre delivering smooth highway tracking, low noise, and
                     long-wearing steer and drive performance.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Hino:</strong> 300</li>
-                    <li><strong>Fuso:</strong> Canter</li>
-                    <li><strong>Isuzu:</strong> NPR</li>
-                    <li><strong>Toyota:</strong> Coaster minibus</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-7-50r16-lt-14pr-tr690-tube-tyre-122-118g.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 7.50R16 TR690 (14PR tube)"
-                  data-quote-size="7.50R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="7.50R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Hino</strong><span>300</span></li>
+            <li><strong>Fuso</strong><span>Canter</span></li>
+            <li><strong>Isuzu</strong><span>NPR</span></li>
+            <li><strong>Toyota</strong><span>Coaster minibus</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="7-50r16-tr668"
               data-fitment="7.50r16 tr668 hino 300, fuso canter, isuzu npr, light truck regional haul">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-7-50r16-lt-14pr-tr668-tube-tyre-122-118l.png"
                   alt="Triangle 7.50R16 TR668 (14PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tube · 14PR</span>
-                  <h3>Triangle 7.50R16 TR668 (14PR tube)</h3>
-                  <p>Heavy-duty 14PR regional haul tyre featuring a deep traction tread and reinforced casing for
+            <div class="tp-product-info">
+              <h3>Triangle 7.50R16 TR668 (14PR tube)</h3>
+              <p>Heavy-duty 14PR regional haul tyre featuring a deep traction tread and reinforced casing for
                     dependable grip on mixed urban and regional roads.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Hino:</strong> 300</li>
-                    <li><strong>Fuso:</strong> Canter</li>
-                    <li><strong>Isuzu:</strong> NPR</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-7-50r16-lt-14pr-tr668-tube-tyre-122-118l.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 7.50R16 TR668 (14PR tube)"
-                  data-quote-size="7.50R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="7.50R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Hino</strong><span>300</span></li>
+            <li><strong>Fuso</strong><span>Canter</span></li>
+            <li><strong>Isuzu</strong><span>NPR</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="8-25r16-tr668"
               data-fitment="8.25r16 tr668 fuso canter (heavy), isuzu npr/nps, hino 300 heavy-duty variant">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-8-25r16-lt-16pr-tr668-tube-tyre-128-124m.png"
                   alt="Triangle 8.25R16 TR668 (16PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tube · 16PR</span>
-                  <h3>Triangle 8.25R16 TR668 (16PR tube)</h3>
-                  <p>High-load 16PR regional drive and all-position tyre built with a reinforced carcass for maximum
+            <div class="tp-product-info">
+              <h3>Triangle 8.25R16 TR668 (16PR tube)</h3>
+              <p>High-load 16PR regional drive and all-position tyre built with a reinforced carcass for maximum
                     payload capacity and chip resistance.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Fuso:</strong> Canter (heavy)</li>
-                    <li><strong>Isuzu:</strong> NPR/NPS</li>
-                    <li><strong>Hino:</strong> 300 heavy-duty variant</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-8-25r16-lt-16pr-tr668-tube-tyre-128-124m.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 8.25R16 TR668 (16PR tube)"
-                  data-quote-size="8.25R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="8.25R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Fuso</strong><span>Canter (heavy)</span></li>
+            <li><strong>Isuzu</strong><span>NPR/NPS</span></li>
+            <li><strong>Hino</strong><span>300 heavy-duty variant</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="8-25r16-tr685"
               data-fitment="8.25r16 tr685 fuso canter (heavy), isuzu npr/nps, all-position alternative to tr668">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-8-25r16-lt-16pr-tr685-tube-tyre-128-124m.png"
                   alt="Triangle 8.25R16 TR685 (16PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tube · 16PR</span>
-                  <h3>Triangle 8.25R16 TR685 (16PR tube)</h3>
-                  <p>All-position 16PR commercial rib-lug tyre engineered for even wear, strong wet-weather traction,
+            <div class="tp-product-info">
+              <h3>Triangle 8.25R16 TR685 (16PR tube)</h3>
+              <p>All-position 16PR commercial rib-lug tyre engineered for even wear, strong wet-weather traction,
                     and heavy-duty steer or drive axle service.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Fuso:</strong> Canter (heavy)</li>
-                    <li><strong>Isuzu:</strong> NPR/NPS</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-8-25r16-lt-16pr-tr685-tube-tyre-128-124m.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 8.25R16 TR685 (16PR tube)"
-                  data-quote-size="8.25R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="8.25R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Fuso</strong><span>Canter (heavy)</span></li>
+            <li><strong>Isuzu</strong><span>NPR/NPS</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="6-50r16-tr608"
               data-fitment="6.50r16 tr608 small light trucks, mitsubishi canter (small), older toyota dyna">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-6-50r16lt-10pr-tr608-107-102n-tube-tyre.png"
                   alt="Triangle 6.50R16 TR608 (10PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tube · 10PR</span>
-                  <h3>Triangle 6.50R16 TR608 (10PR tube)</h3>
-                  <p>Durable 10PR light truck radial designed for agile urban delivery, puncture resistance, and
+            <div class="tp-product-info">
+              <h3>Triangle 6.50R16 TR608 (10PR tube)</h3>
+              <p>Durable 10PR light truck radial designed for agile urban delivery, puncture resistance, and
                     reliable daily service on lighter commercial rims.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Mitsubishi:</strong> Canter (small)</li>
-                    <li><strong>Toyota:</strong> Dyna (older)</li>
-                    <li><strong>Other:</strong> Small light trucks</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-6-50r16lt-10pr-tr608-107-102n-tube-tyre.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 6.50R16 TR608 (10PR tube)"
-                  data-quote-size="6.50R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="6.50R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Mitsubishi</strong><span>Canter (small)</span></li>
+            <li><strong>Toyota</strong><span>Dyna (older)</span></li>
+            <li><strong>Other</strong><span>Small light trucks</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
             <article class="tp-card tp-product" id="7-00r16-tr690"
               data-fitment="7.00r16 tr690 mitsubishi canter, toyota dyna, light truck general haul">
-              <div class="tp-product-img has-img"><img
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img
                   src="lt_product_images/triangle-7-00r16-lt-14pr-tr690-tube-tyre-118-114k.png"
                   alt="Triangle 7.00R16 TR690 (14PR tube)" loading="lazy" /></div>
-              <div class="tp-product-split">
-                <div class="tp-product-info">
-                  <span class="tp-tag">Tube · 14PR</span>
-                  <h3>Triangle 7.00R16 TR690 (14PR tube)</h3>
-                  <p>Versatile 14PR all-position rib tyre offering steady highway stability, reinforced sidewall
+            <div class="tp-product-info">
+              <h3>Triangle 7.00R16 TR690 (14PR tube)</h3>
+              <p>Versatile 14PR all-position rib tyre offering steady highway stability, reinforced sidewall
                     strength, and high mileage for general commercial haulage.</p>
-                </div>
-                <div class="tp-fitment-box">
-                  <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="1.75" aria-hidden="true">
-                      <path d="M2 6h11v10H2z" />
-                      <path d="M2 13h11" />
-                      <path d="M13 8h4.2c.8 0 1.5.4 1.9 1.1l2.4 3.9c.3.5.5 1 .5 1.6V16h-9V8z" />
-                      <path d="M15.5 10.5h3.2l1.3 2.5h-4.5v-2.5z" />
-                      <path d="M20.5 14.5H22" />
-                      <path d="M1 16h3.5" />
-                      <path d="M9.5 16h6" />
-                      <path d="M20.5 16H23" />
-                      <circle cx="7" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="7" cy="16.5" r="0.8" />
-                      <circle cx="18" cy="16.5" r="2.5" fill="#F5F7FA" />
-                      <circle cx="18" cy="16.5" r="0.8" />
-                    </svg>Compatible vehicles</h3>
-                  <ul class="tp-fitment-list">
-                    <li><strong>Mitsubishi:</strong> Canter</li>
-                    <li><strong>Toyota:</strong> Dyna</li>
-                    <li><strong>Other:</strong> Light truck general haul</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="tp-product-actions">
-                <a class="tp-btn tp-btn-ghost"
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost"
                   href="https://jbityres.com.au/triangle-7-00r16-lt-14pr-tr690-tube-tyre-118-114k.html" target="_blank"
-                  rel="noopener">View product</a>
+                  rel="noopener">View Product</a>
                 <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 7.00R16 TR690 (14PR tube)"
-                  data-quote-size="7.00R16">Request a quote</a>
-              </div>
-            </article>
+                  data-quote-size="7.00R16">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Mitsubishi</strong><span>Canter</span></li>
+            <li><strong>Toyota</strong><span>Dyna</span></li>
+            <li><strong>Other</strong><span>Light truck general haul</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
 
           </div>
         </div>
@@ -1670,7 +1335,26 @@
 
     
         </div>
-        <script defer src="../assets/jbi/alpine.min.js"></script>
+        <script>
+  (function () {
+    document.querySelectorAll('.tp-fitment-col').forEach(function (col) {
+      var rows = col.querySelectorAll('ul.tp-fitment-list li');
+      var wrap = col.querySelector('.tp-fitment-more');
+      var btn = wrap && wrap.querySelector('button');
+      if (!wrap || !btn) return;
+      if (rows.length <= 3) {
+        wrap.style.display = 'none';
+        return;
+      }
+      btn.addEventListener('click', function () {
+        var expanded = col.classList.toggle('is-expanded');
+        btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+      });
+    });
+  })();
+</script>
+<script defer src="../assets/jbi/alpine.min.js"></script>
 </body>
 
 </html>

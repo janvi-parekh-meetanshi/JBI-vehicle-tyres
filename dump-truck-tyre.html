@@ -127,44 +127,48 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-card li{margin-bottom:6px}
 .tp-tag{display:inline-block;align-self:flex-start;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#f3f4f6;color:var(--tp-ink);padding:6px 12px;border-radius:4px;margin-bottom:12px;line-height:1.2}
 #range{background:#FFFFFF}
-.tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:12px;padding:20px;color:#1A1D20;display:grid;grid-template-columns:145px 1fr;grid-template-rows:auto auto 1fr;gap:16px;align-items:start}
-.tp-product .tp-tag{display:none}
-.tp-product h3{font-size:17px;line-height:1.3;color:#1A1D20;margin:0 0 6px;font-weight:700}
-.tp-product-img{position:relative;overflow:hidden;width:145px;height:145px;background:#FFFFFF;border:1px solid #EAECEF;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05);display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px;grid-column:1;grid-row:1}
-.tp-product-img.has-img{background:#FFFFFF;border:1px solid #EAECEF;padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05)}
+#range .tp-wrap{max-width:1200px}
+#range .tp-grid-2{grid-template-columns:1fr;gap:24px}
+.tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:16px;box-shadow:0 2px 10px rgba(16,24,40,.04);overflow:hidden;padding:0;color:#1A1D20;display:flex;flex-direction:column}
+.tp-product-overview{padding:18px;border-bottom:1px solid #E5E9EF;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.tp-product-top{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tp-product-img{position:relative;overflow:hidden;width:100%;height:190px;flex-shrink:0;background:#FFFFFF;border:1px solid rgba(229,231,235,.35);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px}
+.tp-product-img.has-img{background:#FFFFFF;border:1px solid rgba(229,231,235,.35);padding:12px;border-radius:8px}
+.tp-product-img--placeholder{background:#F7F8FA}
+.tp-product-img--placeholder span{font-weight:800;color:#20242B;font-size:15px;line-height:1.25;text-align:center}
 .tp-product-img img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;display:block;border:0;margin:0 auto}
-.tp-product-split{display:contents}
-.tp-product-info{grid-column:2;grid-row:1}
-.tp-product-info p{color:#5A626A;font-size:13px;line-height:1.5;margin:0}
-.tp-fitment-box{background:#F5F7FA;border:0;border-radius:8px;padding:14px 16px;grid-column:1 / -1;grid-row:2;margin-top:2px}
-.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 10px}
-.tp-fitment-title svg{width:18px;height:18px;flex-shrink:0;color:#1A1D20}
-.tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem 1.25rem;color:#111827;font-size:14px;font-weight:500;line-height:1.4}
-.tp-card ul.tp-fitment-list li{margin:0;padding:6px 0;border-top:1px solid #E9ECEF;border-radius:0;display:flex;justify-content:flex-start;align-items:baseline;gap:.5rem;transition:background .15s,color .15s}
-.tp-card ul.tp-fitment-list li:nth-child(-n+2){border-top:0;padding-top:2px}
-.tp-card ul.tp-fitment-list li strong{color:#374151;font-weight:600;flex-shrink:0}
-.tp-card ul.tp-fitment-list li.is-match{background:rgba(214,40,57,.08);color:#111827;padding:6px 8px;border-radius:6px}
-.tp-card ul.tp-fitment-list li.is-match strong{color:#D62839}
-.tp-product-actions{margin-top:auto;align-self:end;display:grid;grid-template-columns:1fr 1fr;gap:12px;grid-column:1 / -1;grid-row:3}
-.tp-product-actions .tp-btn{width:100%;padding:10px 14px;font-size:.9rem;min-height:46px;border-radius:6px}
+.tp-product-info{width:100%;min-width:0}
+.tp-product h3{font-size:25px;line-height:1.3;color:#1A1D20;margin:0 0 8px;font-weight:700}
+.tp-product-info p{color:#5A626A;font-size:13.5px;line-height:1.5;margin:0}
+.tp-product-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tp-product-actions .tp-btn{width:100%;padding:10px 10px;font-size:.84rem;min-height:44px;border-radius:6px;white-space:nowrap}
 .tp-product-actions .tp-btn-primary{background:#e2334a;color:#FFFFFF}
 .tp-product-actions .tp-btn-primary:hover{background:#c9253b}
 .tp-product-actions .tp-btn-ghost{background:#FFFFFF;border:1px solid #D1D5DB;color:#1A1D20}
 .tp-product-actions .tp-btn-ghost:hover{background:#F5F7FA;border-color:#9CA3AF;color:#1A1D20}
-@media (min-width:1024px){
-  #range .tp-grid-2{gap:32px}
+.tp-fitment-col{padding:18px;display:flex;flex-direction:column}
+.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 8px}
+.tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}
+.tp-card ul.tp-fitment-list li{margin:0;padding:5px 0;border-bottom:1px solid #E5E7EB;border-radius:0;display:flex;flex-direction:column;gap:2px}
+.tp-card ul.tp-fitment-list li:last-child{border-bottom:0;padding-bottom:0}
+.tp-card ul.tp-fitment-list li strong{color:#111827;font-size:14px;font-weight:700;line-height:1.35}
+.tp-card ul.tp-fitment-list li span{color:#6B7280;font-size:13px;font-weight:400;line-height:1.4}
+.tp-fitment-more{margin-top:auto;padding-top:14px;text-align:center}
+.tp-fitment-more button,.tp-fitment-more a{background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:700;color:#e2334a;text-decoration:none}
+.tp-fitment-more button:hover,.tp-fitment-more a:hover{text-decoration:underline}
+@media (max-width:899px){
+  .tp-fitment-col:not(.is-expanded) ul.tp-fitment-list li:nth-child(n+4){display:none}
 }
-@media (max-width:1023px) and (min-width:768px){
-  .tp-product{padding:16px;grid-template-columns:110px 1fr}
-  .tp-product-img,.tp-product-img.has-img{width:110px;height:110px}
+@media (min-width:560px){
+  .tp-product-top{flex-direction:row;gap:20px}
+  .tp-product-img,.tp-product-img.has-img{width:165px;height:165px;padding:8px}
 }
-@media (max-width:559px){
-  .tp-product{grid-template-columns:1fr;grid-template-rows:auto}
-  .tp-product-img,.tp-product-img.has-img{width:130px;height:130px}
-  .tp-product-img,.tp-product-info{grid-column:1;grid-row:auto}
-  .tp-fitment-box,.tp-product-actions{grid-row:auto}
-  .tp-card ul.tp-fitment-list{grid-template-columns:1fr}
-  .tp-card ul.tp-fitment-list li:nth-child(2){border-top:1px solid #E9ECEF;padding-top:6px}
+@media (min-width:900px){
+  .tp-product{display:grid;grid-template-columns:54% 46%}
+  .tp-product-overview{padding:24px;border-right:1px solid #E5E9EF;border-bottom:0}
+  .tp-product-img,.tp-product-img.has-img{width:180px;height:180px}
+  .tp-fitment-col{padding:24px;padding-left:35px}
+  .tp-fitment-more{display:none}
 }
 @media (max-width:420px){
   .tp-product-actions{grid-template-columns:1fr}
@@ -173,7 +177,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-brand-card{background:#fff;border:1px solid var(--tp-line);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column}
 .tp-brand-card h3{margin-bottom:12px;font-size:1.1rem}
 .tp-brand-card ul{list-style:none;padding:0;margin:0 0 18px;color:#374151;font-size:.9rem;line-height:1.4}
-.tp-brand-card li{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:8px 0;border-bottom:1px solid #f1f3f5;margin-bottom:0}
+.tp-brand-card li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:10px 0;border-bottom:1px solid #f1f3f5;margin-bottom:0}
 .tp-brand-card li:last-child{border-bottom:0}
 .tp-brand-card li span{background:#f3f4f6;color:#1A1D20;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12.5px;white-space:nowrap;flex-shrink:0}
 .tp-brand-link{margin-top:auto;align-self:flex-start;font-weight:700;font-size:.92rem;color:var(--tp-red);text-decoration:none}
@@ -316,260 +320,280 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
     <div class="tp-grid-2">
 
       <article class="tp-card tp-product" data-brands="cat volvo bell komatsu doosan hyundai" data-fitment="cat caterpillar 745 740 740gc volvo a40g a45g bell b40e b45e komatsu hm400 doosan da40 da45 hyundai ha40 ha45 articulated dump truck adt 29.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb516_7.png" alt="Triangle 29.5R25 TB516 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-3 &middot; T2 &middot; TUBELESS</span>
-            <h3>Triangle 29.5R25 TB516 (E-3 T2 Tubeless)</h3>
-            <p>Heat-resistant E-3 radial compound engineered for long surface hauls where casing temperature control is critical.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb516_7.png" alt="Triangle 29.5R25 TB516 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 29.5R25 TB516 (E-3 T2 Tubeless)</h3>
+              <p>Heat-resistant E-3 radial compound engineered for long surface hauls where casing temperature control is critical.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 745 (6x radials), 740 / 740 GC</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A40G, A45G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B40E, B45E</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM400</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA40 / DA45</li>
-              <li data-brand-row="hyundai"><strong>Hyundai:</strong> HA40 / HA45</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb516-e-3-t2-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB516 (E-3 T2 Tubeless)" data-quote-size="29.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb516-e-3-t2-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB516 (E-3 T2 Tubeless)" data-quote-size="29.5R25">Request a quote</a>
-        </div>
-      </article>
-
-      <article class="tp-card tp-product" data-brands="cat volvo bell komatsu doosan hyundai" data-fitment="cat caterpillar 745 740 740gc volvo a40g a45g bell b40e b45e komatsu hm400 doosan da40 da45 hyundai ha40 ha45 articulated dump truck adt 29.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598_1.png" alt="Triangle 29.5R25 TB598 E-3 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-3 &middot; T3 &middot; TUBELESS</span>
-            <h3>Triangle 29.5R25 TB598 (E-3 T3 Tubeless)</h3>
-            <p>Non-directional E-3 tread with a cut-resistant T3 compound for mixed quarry and civil haulage.</p>
-          </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 745 (6x radials), 740 / 740 GC</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A40G, A45G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B40E, B45E</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM400</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA40 / DA45</li>
-              <li data-brand-row="hyundai"><strong>Hyundai:</strong> HA40 / HA45</li>
-            </ul>
-          </div>
-        </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598-e-3-t3-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598 (E-3 T3 Tubeless)" data-quote-size="29.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>745 (6x radials), 740 / 740 GC</span></li>
+            <li><strong>Volvo</strong><span>A40G, A45G</span></li>
+            <li><strong>Bell</strong><span>B40E, B45E</span></li>
+            <li><strong>Komatsu</strong><span>HM400</span></li>
+            <li><strong>Doosan</strong><span>DA40 / DA45</span></li>
+            <li><strong>Hyundai</strong><span>HA40 / HA45</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat volvo bell komatsu doosan hyundai" data-fitment="cat caterpillar 745 740 740gc volvo a40g a45g bell b40e b45e komatsu hm400 doosan da40 da45 hyundai ha40 ha45 articulated dump truck adt 29.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_2.png" alt="Triangle 29.5R25 TB598S E-4 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-4 &middot; T2 &middot; TUBELESS</span>
-            <h3>Triangle 29.5R25 TB598S (E-4 T2 Tubeless)</h3>
-            <p>Deep E-4 lug pattern paired with a T2 compound for longer hauls over moderate rock.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598_1.png" alt="Triangle 29.5R25 TB598 E-3 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 29.5R25 TB598 (E-3 T3 Tubeless)</h3>
+              <p>Non-directional E-3 tread with a cut-resistant T3 compound for mixed quarry and civil haulage.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 745 (6x radials), 740 / 740 GC</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A40G, A45G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B40E, B45E</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM400</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA40 / DA45</li>
-              <li data-brand-row="hyundai"><strong>Hyundai:</strong> HA40 / HA45</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598-e-3-t3-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598 (E-3 T3 Tubeless)" data-quote-size="29.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598s-e-4-t2-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598S (E-4 T2 Tubeless)" data-quote-size="29.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>745 (6x radials), 740 / 740 GC</span></li>
+            <li><strong>Volvo</strong><span>A40G, A45G</span></li>
+            <li><strong>Bell</strong><span>B40E, B45E</span></li>
+            <li><strong>Komatsu</strong><span>HM400</span></li>
+            <li><strong>Doosan</strong><span>DA40 / DA45</span></li>
+            <li><strong>Hyundai</strong><span>HA40 / HA45</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat volvo bell komatsu doosan hyundai" data-fitment="cat caterpillar 745 740 740gc volvo a40g a45g bell b40e b45e komatsu hm400 doosan da40 da45 hyundai ha40 ha45 articulated dump truck adt 29.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_3.png" alt="Triangle 29.5R25 TB598S E-4 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-4 &middot; T3 &middot; TUBELESS</span>
-            <h3>Triangle 29.5R25 TB598S (E-4 T3 Tubeless)</h3>
-            <p>Extra-deep E-4 tread and cut-resistant T3 compound built for severe rocky mine and quarry faces.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_2.png" alt="Triangle 29.5R25 TB598S E-4 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 29.5R25 TB598S (E-4 T2 Tubeless)</h3>
+              <p>Deep E-4 lug pattern paired with a T2 compound for longer hauls over moderate rock.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 745 (6x radials), 740 / 740 GC</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A40G, A45G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B40E, B45E</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM400</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA40 / DA45</li>
-              <li data-brand-row="hyundai"><strong>Hyundai:</strong> HA40 / HA45</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598s-e-4-t2-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598S (E-4 T2 Tubeless)" data-quote-size="29.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598s-e-4-t3-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598S (E-4 T3 Tubeless)" data-quote-size="29.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>745 (6x radials), 740 / 740 GC</span></li>
+            <li><strong>Volvo</strong><span>A40G, A45G</span></li>
+            <li><strong>Bell</strong><span>B40E, B45E</span></li>
+            <li><strong>Komatsu</strong><span>HM400</span></li>
+            <li><strong>Doosan</strong><span>DA40 / DA45</span></li>
+            <li><strong>Hyundai</strong><span>HA40 / HA45</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
+
+      <article class="tp-card tp-product" data-brands="cat volvo bell komatsu doosan hyundai" data-fitment="cat caterpillar 745 740 740gc volvo a40g a45g bell b40e b45e komatsu hm400 doosan da40 da45 hyundai ha40 ha45 articulated dump truck adt 29.5r25">
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_3.png" alt="Triangle 29.5R25 TB598S E-4 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 29.5R25 TB598S (E-4 T3 Tubeless)</h3>
+              <p>Extra-deep E-4 tread and cut-resistant T3 compound built for severe rocky mine and quarry faces.</p>
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5r25-tb598s-e-4-t3-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5R25 TB598S (E-4 T3 Tubeless)" data-quote-size="29.5R25">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>745 (6x radials), 740 / 740 GC</span></li>
+            <li><strong>Volvo</strong><span>A40G, A45G</span></li>
+            <li><strong>Bell</strong><span>B40E, B45E</span></li>
+            <li><strong>Komatsu</strong><span>HM400</span></li>
+            <li><strong>Doosan</strong><span>DA40 / DA45</span></li>
+            <li><strong>Hyundai</strong><span>HA40 / HA45</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat terex komatsu volvo" data-fitment="cat caterpillar 621 627 631 terex ts14 ts24 scraper earthmover rigid quarry dump truck 29.5-29 29.5x29 28pr">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tl612_31.png" alt="Triangle 29.5-29 28PR TL612 E-3/L-3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">BIAS &middot; 28PR &middot; E-3/L-3 &middot; TUBELESS</span>
-            <h3>Triangle 29.5-29 28PR TL612 (E-3/L-3 Tubeless)</h3>
-            <p>Heavy-duty 28-ply bias construction delivering sidewall stability and puncture resistance in rough off-road conditions.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tl612_31.png" alt="Triangle 29.5-29 28PR TL612 E-3/L-3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 29.5-29 28PR TL612 (E-3/L-3 Tubeless)</h3>
+              <p>Heavy-duty 28-ply bias construction delivering sidewall stability and puncture resistance in rough off-road conditions.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 621 / 627 / 631</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TS14 / TS24</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> Heavy site haulers</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> Heavy quarry haulers</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5-29-28pr-tl612-e-3-l-3-tubeless-eu.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5-29 28PR TL612 (E-3/L-3 Tubeless)" data-quote-size="29.5-29">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-29-5-29-28pr-tl612-e-3-l-3-tubeless-eu.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 29.5-29 28PR TL612 (E-3/L-3 Tubeless)" data-quote-size="29.5-29">Request a quote</a>
-        </div>
-      </article>
-
-      <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb516_13.png" alt="Triangle 23.5R25 TB516 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-3 &middot; T2 &middot; TUBELESS</span>
-            <h3>Triangle 23.5R25 TB516 (E-3 T2 Tubeless)</h3>
-            <p>Cool-running E-3 radial compound built for extended haulage cycles and high-speed mine and civil haul roads.</p>
-          </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 730 / 730 GC</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM300 (incl. HM300-3)</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A25G, A30G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B25E, B30E</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA30</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TA250 / TA300</li>
-            </ul>
-          </div>
-        </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb516-e-3-t2-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB516 (E-3 T2 Tubeless)" data-quote-size="23.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>621 / 627 / 631</span></li>
+            <li><strong>Terex</strong><span>TS14 / TS24</span></li>
+            <li><strong>Komatsu</strong><span>Heavy site haulers</span></li>
+            <li><strong>Volvo</strong><span>Heavy quarry haulers</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598_4.png" alt="Triangle 23.5R25 TB598 E-3/L-3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-3/L-3 &middot; TUBELESS</span>
-            <h3>Triangle 23.5R25 TB598 (E-3/L-3 Tubeless)</h3>
-            <p>Versatile E-3/L-3 pattern offering strong traction and even wear on compacted and loose haul roads.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb516_13.png" alt="Triangle 23.5R25 TB516 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 23.5R25 TB516 (E-3 T2 Tubeless)</h3>
+              <p>Cool-running E-3 radial compound built for extended haulage cycles and high-speed mine and civil haul roads.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 730 / 730 GC</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM300 (incl. HM300-3)</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A25G, A30G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B25E, B30E</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA30</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TA250 / TA300</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb516-e-3-t2-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB516 (E-3 T2 Tubeless)" data-quote-size="23.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598-e-3-l-3-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598 (E-3/L-3 Tubeless)" data-quote-size="23.5R25">Request a quote</a>
-        </div>
-      </article>
-
-      <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_7.png" alt="Triangle 23.5R25 TB598S E-4 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-4 &middot; T2 &middot; TUBELESS</span>
-            <h3>Triangle 23.5R25 TB598S (E-4 T2 Tubeless)</h3>
-            <p>Deep E-4 tread depth delivering extended wear life on abrasive haul roads without excessive heat retention.</p>
-          </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 730 / 730 GC</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM300 (incl. HM300-3)</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A25G, A30G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B25E, B30E</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA30</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TA250 / TA300</li>
-            </ul>
-          </div>
-        </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598s-e-4-t2-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598S (E-4 T2 Tubeless)" data-quote-size="23.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>730 / 730 GC</span></li>
+            <li><strong>Komatsu</strong><span>HM300 (incl. HM300-3)</span></li>
+            <li><strong>Volvo</strong><span>A25G, A30G</span></li>
+            <li><strong>Bell</strong><span>B25E, B30E</span></li>
+            <li><strong>Doosan</strong><span>DA30</span></li>
+            <li><strong>Terex</strong><span>TA250 / TA300</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_8.png" alt="Triangle 23.5R25 TB598S E-4 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-4 &middot; T3 &middot; TUBELESS</span>
-            <h3>Triangle 23.5R25 TB598S (E-4 T3 Tubeless)</h3>
-            <p>Built for harsh quarry and mining haul roads where sharp rock cuts and chunking are primary risks.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598_4.png" alt="Triangle 23.5R25 TB598 E-3/L-3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 23.5R25 TB598 (E-3/L-3 Tubeless)</h3>
+              <p>Versatile E-3/L-3 pattern offering strong traction and even wear on compacted and loose haul roads.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 730 / 730 GC</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM300 (incl. HM300-3)</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A25G, A30G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B25E, B30E</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA30</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TA250 / TA300</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598-e-3-l-3-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598 (E-3/L-3 Tubeless)" data-quote-size="23.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598s-e-4-t3-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598S (E-4 T3 Tubeless)" data-quote-size="23.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>730 / 730 GC</span></li>
+            <li><strong>Komatsu</strong><span>HM300 (incl. HM300-3)</span></li>
+            <li><strong>Volvo</strong><span>A25G, A30G</span></li>
+            <li><strong>Bell</strong><span>B25E, B30E</span></li>
+            <li><strong>Doosan</strong><span>DA30</span></li>
+            <li><strong>Terex</strong><span>TA250 / TA300</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
       <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
-        <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tl528_2.png" alt="Triangle 23.5R25 TL528 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
-        <div class="tp-product-split">
-          <div class="tp-product-info">
-            <span class="tp-tag">RADIAL &middot; E-3 &middot; T2 &middot; TUBELESS</span>
-            <h3>Triangle 23.5R25 TL528 (E-3 T2 Tubeless)</h3>
-            <p>Wide-base E-3 tread designed for lateral stability, strong traction, and cooler operating temperatures on site hauls.</p>
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_7.png" alt="Triangle 23.5R25 TB598S E-4 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 23.5R25 TB598S (E-4 T2 Tubeless)</h3>
+              <p>Deep E-4 tread depth delivering extended wear life on abrasive haul roads without excessive heat retention.</p>
+            </div>
           </div>
-          <div class="tp-fitment-box">
-            <h3 class="tp-fitment-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h10l2 5H2z"/><path d="M12 10h6l3 3v3h-9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/><path d="M9 17.5h6"/></svg>Compatible equipment</h3>
-            <ul class="tp-fitment-list">
-              <li data-brand-row="cat"><strong>Cat:</strong> 730 / 730 GC</li>
-              <li data-brand-row="komatsu"><strong>Komatsu:</strong> HM300 (incl. HM300-3)</li>
-              <li data-brand-row="volvo"><strong>Volvo:</strong> A25G, A30G</li>
-              <li data-brand-row="bell"><strong>Bell:</strong> B25E, B30E</li>
-              <li data-brand-row="doosan"><strong>Doosan:</strong> DA30</li>
-              <li data-brand-row="terex"><strong>Terex:</strong> TA250 / TA300</li>
-            </ul>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598s-e-4-t2-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598S (E-4 T2 Tubeless)" data-quote-size="23.5R25">Request a Quote</a>
           </div>
         </div>
-        <div class="tp-product-actions">
-          <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tl528-e-3-t2-tubeless.html">View product</a>
-          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TL528 (E-3 T2 Tubeless)" data-quote-size="23.5R25">Request a quote</a>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>730 / 730 GC</span></li>
+            <li><strong>Komatsu</strong><span>HM300 (incl. HM300-3)</span></li>
+            <li><strong>Volvo</strong><span>A25G, A30G</span></li>
+            <li><strong>Bell</strong><span>B25E, B30E</span></li>
+            <li><strong>Doosan</strong><span>DA30</span></li>
+            <li><strong>Terex</strong><span>TA250 / TA300</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
+
+      <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tb598s_8.png" alt="Triangle 23.5R25 TB598S E-4 T3 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 23.5R25 TB598S (E-4 T3 Tubeless)</h3>
+              <p>Built for harsh quarry and mining haul roads where sharp rock cuts and chunking are primary risks.</p>
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tb598s-e-4-t3-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TB598S (E-4 T3 Tubeless)" data-quote-size="23.5R25">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>730 / 730 GC</span></li>
+            <li><strong>Komatsu</strong><span>HM300 (incl. HM300-3)</span></li>
+            <li><strong>Volvo</strong><span>A25G, A30G</span></li>
+            <li><strong>Bell</strong><span>B25E, B30E</span></li>
+            <li><strong>Doosan</strong><span>DA30</span></li>
+            <li><strong>Terex</strong><span>TA250 / TA300</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+        </div>
+      </article>
+
+      <article class="tp-card tp-product" data-brands="cat komatsu volvo bell doosan terex" data-fitment="cat caterpillar 730 730gc komatsu hm300 hm3003 volvo a25g a30g bell b25e b30e doosan da30 terex ta250 ta300 articulated dump truck adt 23.5r25">
+        <div class="tp-product-overview">
+          <div class="tp-product-top">
+            <div class="tp-product-img has-img"><img src="dump%20truck%20tyre%20images/tl528_2.png" alt="Triangle 23.5R25 TL528 E-3 T2 Tubeless dump truck tyre" loading="lazy" decoding="async"></div>
+            <div class="tp-product-info">
+              <h3>Triangle 23.5R25 TL528 (E-3 T2 Tubeless)</h3>
+              <p>Wide-base E-3 tread designed for lateral stability, strong traction, and cooler operating temperatures on site hauls.</p>
+            </div>
+          </div>
+          <div class="tp-product-actions">
+            <a class="tp-btn tp-btn-ghost" href="https://jbityres.com.au/triangle-23-5r25-tl528-e-3-t2-tubeless.html">View Product</a>
+          <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 23.5R25 TL528 (E-3 T2 Tubeless)" data-quote-size="23.5R25">Request a Quote</a>
+          </div>
+        </div>
+        <div class="tp-fitment-col">
+          <h3 class="tp-fitment-title">Compatible Vehicles</h3>
+          <ul class="tp-fitment-list">
+            <li><strong>Cat</strong><span>730 / 730 GC</span></li>
+            <li><strong>Komatsu</strong><span>HM300 (incl. HM300-3)</span></li>
+            <li><strong>Volvo</strong><span>A25G, A30G</span></li>
+            <li><strong>Bell</strong><span>B25E, B30E</span></li>
+            <li><strong>Doosan</strong><span>DA30</span></li>
+            <li><strong>Terex</strong><span>TA250 / TA300</span></li>
+          </ul>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
         </div>
       </article>
 
@@ -666,6 +690,25 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 
 
 </div>
+<script>
+  (function () {
+    document.querySelectorAll('.tp-fitment-col').forEach(function (col) {
+      var rows = col.querySelectorAll('ul.tp-fitment-list li');
+      var wrap = col.querySelector('.tp-fitment-more');
+      var btn = wrap && wrap.querySelector('button');
+      if (!wrap || !btn) return;
+      if (rows.length <= 3) {
+        wrap.style.display = 'none';
+        return;
+      }
+      btn.addEventListener('click', function () {
+        var expanded = col.classList.toggle('is-expanded');
+        btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+      });
+    });
+  })();
+</script>
 <script defer src="../assets/jbi/alpine.min.js"></script>
 </body>
 </html>
