@@ -170,9 +170,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
   .tp-fitment-col{padding:24px;padding-left:35px}
   .tp-fitment-more{display:none}
 }
-@media (max-width:420px){
-  .tp-product-actions{grid-template-columns:1fr}
-}
+
 .tp-brand-grid{display:grid;grid-template-columns:1fr;gap:16px}
 .tp-brand-card{background:#fff;border:1px solid var(--tp-line);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column}
 .tp-brand-card h3{margin-bottom:12px;font-size:1.1rem}
@@ -358,7 +356,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>SD110, SD115, SD135</span></li>
             <li><strong>Sakai / JCB</strong><span>SV512, SV520, VM115, VM132</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
       <article class="tp-card tp-product" data-brands="cat bomag dynapac hamm volvo sakai" data-fitment="cat caterpillar cs56b cs64b cs66b cp56b bomag bw211 bw213 dynapac ca2500 ca250 ca3500 hamm 3410 3411 3412 h13i volvo sd110 sd115 sd135 sakai sv512 sv520 jcb vm115 vm132 23.1-26">
@@ -385,7 +383,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>SD110, SD115, SD135</span></li>
             <li><strong>Sakai / JCB</strong><span>SV512, SV520, VM115, VM132</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
       <article class="tp-card tp-product" data-brands="cat bomag dynapac hamm volvo sakai" data-fitment="cat caterpillar cs56b cs64b cs66b cp56b bomag bw211 bw213 dynapac ca2500 ca250 ca3500 hamm 3410 3411 3412 h13i volvo sd110 sd115 sd135 sakai sv512 sv520 jcb vm115 vm132 23.1-26">
@@ -412,7 +410,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>SD110, SD115, SD135</span></li>
             <li><strong>Sakai / JCB</strong><span>SV512, SV520, VM115, VM132</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
       <article class="tp-card tp-product" data-brands="cat bomag dynapac hamm volvo sakai" data-fitment="cat caterpillar cs56b cs64b cs66b cp56b bomag bw211 bw213 dynapac ca2500 ca250 ca3500 hamm 3410 3411 3412 h13i volvo sd110 sd115 sd135 sakai sv512 sv520 jcb vm115 vm132 23.1-26">
@@ -439,7 +437,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>SD110, SD115, SD135</span></li>
             <li><strong>Sakai / JCB</strong><span>SV512, SV520, VM115, VM132</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
       <article class="tp-card tp-product" data-brands="cat bomag dynapac hamm volvo sakai" data-fitment="cat caterpillar cs56b cs64b cs66b cp56b bomag bw211 bw213 dynapac ca2500 ca250 ca3500 hamm 3410 3411 3412 h13i volvo sd110 sd115 sd135 sakai sv512 sv520 jcb vm115 vm132 23.1-26">
@@ -466,7 +464,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>SD110, SD115, SD135</span></li>
             <li><strong>Sakai / JCB</strong><span>SV512, SV520, VM115, VM132</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
     </div>
@@ -568,7 +566,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
       btn.addEventListener('click', function () {
         var expanded = col.classList.toggle('is-expanded');
         btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all';
       });
     });
   })();

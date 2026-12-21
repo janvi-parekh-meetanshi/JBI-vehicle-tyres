@@ -194,9 +194,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
   .tp-fitment-col{padding:24px;padding-left:35px}
   .tp-fitment-more{display:none}
 }
-@media (max-width:420px){
-  .tp-product-actions{grid-template-columns:1fr}
-}
+
 .tp-brand-grid{display:grid;grid-template-columns:1fr;gap:16px}
 .tp-brand-card{background:#fff;border:1px solid var(--tp-line);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column}
 .tp-brand-card h3{margin-bottom:12px;font-size:1.1rem}
@@ -367,7 +365,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Volvo</strong><span>FM</span></li>
             <li><strong>Isuzu / Hino</strong><span>Giga, 700 Series</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -393,7 +391,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Western Star</strong><span>4800, 4900</span></li>
             <li><strong>Volvo / Isuzu</strong><span>FM, Giga</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -419,7 +417,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Vawdrey</strong><span>B-Double, Refrigerated</span></li>
             <li><strong>Barker</strong><span>Road Train, Tipper</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -445,7 +443,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Mercedes</strong><span>Actros</span></li>
             <li><strong>DAF / Kenworth</strong><span>XF, Heavy Steer</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -471,7 +469,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Mercedes</strong><span>Actros</span></li>
             <li><strong>Iveco / DAF</strong><span>S-Way, XF</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -497,7 +495,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Freighter</strong><span>Skeletal Trailers</span></li>
             <li><strong>Krueger</strong><span>European Trailers</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -523,7 +521,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Western Star</strong><span>4900, 6900</span></li>
             <li><strong>Barker</strong><span>Heavy Tippers</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -549,7 +547,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Freighter</strong><span>Drop-Deck</span></li>
             <li><strong>Krueger</strong><span>High-Cube Trailer</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -575,7 +573,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Drake / Lusty</strong><span>Low-Loader</span></li>
             <li><strong>Vawdrey</strong><span>Double-Deck</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -601,7 +599,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <li><strong>Krueger</strong><span>Low-Deck</span></li>
             <li><strong>Vawdrey</strong><span>Express Linehaul</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -715,7 +713,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
       btn.addEventListener('click', function () {
         var expanded = col.classList.toggle('is-expanded');
         btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all';
       });
     });
   })();

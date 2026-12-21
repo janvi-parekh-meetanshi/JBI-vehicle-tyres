@@ -537,9 +537,7 @@
   .tp-fitment-col{padding:24px;padding-left:35px}
   .tp-fitment-more{display:none}
 }
-@media (max-width:420px){
-  .tp-product-actions{grid-template-columns:1fr}
-}
+
 .tp-brand-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -938,7 +936,7 @@
             <li><strong>Nissan</strong><span>Patrol GU</span></li>
             <li><strong>Other</strong><span>Light 4WD commercial</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -970,7 +968,7 @@
             <li><strong>Ford</strong><span>Transit</span></li>
             <li><strong>Other</strong><span>Light vans</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1004,7 +1002,7 @@
             <li><strong>Fiat</strong><span>Ducato</span></li>
             <li><strong>Other</strong><span>Light delivery vans</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1037,7 +1035,7 @@
             <li><strong>LDV</strong><span>V80</span></li>
             <li><strong>Other</strong><span>Larger light vans</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1070,7 +1068,7 @@
             <li><strong>Isuzu</strong><span>NPR</span></li>
             <li><strong>Toyota</strong><span>Coaster minibus</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1102,7 +1100,7 @@
             <li><strong>Fuso</strong><span>Canter</span></li>
             <li><strong>Isuzu</strong><span>NPR</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1134,7 +1132,7 @@
             <li><strong>Isuzu</strong><span>NPR/NPS</span></li>
             <li><strong>Hino</strong><span>300 heavy-duty variant</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1165,7 +1163,7 @@
             <li><strong>Fuso</strong><span>Canter (heavy)</span></li>
             <li><strong>Isuzu</strong><span>NPR/NPS</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1197,7 +1195,7 @@
             <li><strong>Toyota</strong><span>Dyna (older)</span></li>
             <li><strong>Other</strong><span>Small light trucks</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1229,7 +1227,7 @@
             <li><strong>Toyota</strong><span>Dyna</span></li>
             <li><strong>Other</strong><span>Light truck general haul</span></li>
           </ul>
-          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all compatible vehicles</button></div>
+          <div class="tp-fitment-more"><button type="button" aria-expanded="false">View all</button></div>
         </div>
       </article>
 
@@ -1349,7 +1347,7 @@
       btn.addEventListener('click', function () {
         var expanded = col.classList.toggle('is-expanded');
         btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all compatible vehicles';
+        btn.textContent = expanded ? 'Show fewer vehicles' : 'View all';
       });
     });
   })();
