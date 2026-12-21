@@ -102,7 +102,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-main{font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:16px}
 .tp-main *{box-sizing:border-box}
 .tp-main img{max-width:100%;height:auto}
-.tp-wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.tp-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .tp-main h1,.tp-main h2,.tp-main h3{line-height:1.2;margin:0 0 12px;font-weight:800;letter-spacing:-.01em}
 .tp-main h1{font-size:clamp(2rem,5vw,3.4rem)}
 .tp-main h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
@@ -151,31 +151,30 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-card li{margin-bottom:6px}
 .tp-tag{display:inline-block;align-self:flex-start;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#f3f4f6;color:var(--tp-ink);padding:6px 12px;border-radius:4px;margin-bottom:12px;line-height:1.2}
 #range{background:#FFFFFF}
+#range .tp-wrap{max-width:1200px}
 #range .tp-grid-2{grid-template-columns:1fr;gap:24px}
 .tp-product{background:#FFFFFF;border:1px solid #E5E9EF;border-radius:16px;box-shadow:0 2px 10px rgba(16,24,40,.04);overflow:hidden;padding:0;color:#1A1D20;display:flex;flex-direction:column}
-.tp-product-overview{padding:20px;border-bottom:1px solid #E5E9EF;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.tp-product-overview{padding:18px;border-bottom:1px solid #E5E9EF;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
 .tp-product-top{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.tp-product-img{position:relative;overflow:hidden;width:100%;height:210px;flex-shrink:0;background:#FFFFFF;border:1px solid #EAECEF;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05);display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px}
-.tp-product-img.has-img{background:#FFFFFF;border:1px solid #EAECEF;padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(16,24,40,.05)}
+.tp-product-img{position:relative;overflow:hidden;width:100%;height:190px;flex-shrink:0;background:#FFFFFF;border:1px solid rgba(229,231,235,.35);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#667085;font-size:.85rem;margin-bottom:0;text-align:center;padding:12px}
+.tp-product-img.has-img{background:#FFFFFF;border:1px solid rgba(229,231,235,.35);padding:12px;border-radius:8px}
 .tp-product-img--placeholder{background:#F7F8FA}
 .tp-product-img--placeholder span{font-weight:800;color:#20242B;font-size:15px;line-height:1.25;text-align:center}
 .tp-product-img img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;display:block;border:0;margin:0 auto}
-.tp-product-info{flex:1;min-width:0}
-.tp-product h3{font-size:18px;line-height:1.3;color:#1A1D20;margin:0 0 8px;font-weight:700}
+.tp-product-info{width:100%;min-width:0}
+.tp-product h3{font-size:25px;line-height:1.3;color:#1A1D20;margin:0 0 8px;font-weight:700}
 .tp-product-info p{color:#5A626A;font-size:13.5px;line-height:1.5;margin:0}
-.tp-spec-strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tp-spec-strip span{display:inline-flex;align-items:center;padding:4px 9px;background:#F3F4F6;border:1px solid #E5E7EB;border-radius:6px;font-size:12px;font-weight:600;color:#374151;line-height:1.2}
-.tp-product-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tp-product-actions .tp-btn{width:100%;padding:10px 14px;font-size:.9rem;min-height:46px;border-radius:6px}
+.tp-product-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tp-product-actions .tp-btn{width:100%;padding:10px 10px;font-size:.84rem;min-height:44px;border-radius:6px;white-space:nowrap}
 .tp-product-actions .tp-btn-primary{background:#e2334a;color:#FFFFFF}
 .tp-product-actions .tp-btn-primary:hover{background:#c9253b}
 .tp-product-actions .tp-btn-ghost{background:#FFFFFF;border:1px solid #D1D5DB;color:#1A1D20}
 .tp-product-actions .tp-btn-ghost:hover{background:#F5F7FA;border-color:#9CA3AF;color:#1A1D20}
-.tp-fitment-col{padding:20px;display:flex;flex-direction:column}
-.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 10px}
+.tp-fitment-col{padding:18px;display:flex;flex-direction:column}
+.tp-fitment-title,h3.tp-fitment-title{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;letter-spacing:0;text-transform:none;color:#1A1D20;margin:0 0 8px}
 .tp-card ul.tp-fitment-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0}
-.tp-card ul.tp-fitment-list li{margin:0;padding:10px 0;border-bottom:1px solid #E9ECEF;border-radius:0;display:flex;flex-direction:column;gap:2px}
-.tp-card ul.tp-fitment-list li:last-child{border-bottom:0}
+.tp-card ul.tp-fitment-list li{margin:0;padding:10px 0;border-bottom:1px solid #E5E7EB;border-radius:0;display:flex;flex-direction:column;gap:2px}
+.tp-card ul.tp-fitment-list li:last-child{border-bottom:0;padding-bottom:0}
 .tp-card ul.tp-fitment-list li strong{color:#111827;font-size:14px;font-weight:700;line-height:1.35}
 .tp-card ul.tp-fitment-list li span{color:#6B7280;font-size:13px;font-weight:400;line-height:1.4}
 .tp-fitment-more{margin-top:auto;padding-top:14px;text-align:center}
@@ -192,7 +191,7 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
   .tp-product{display:grid;grid-template-columns:54% 46%}
   .tp-product-overview{padding:24px;border-right:1px solid #E5E9EF;border-bottom:0}
   .tp-product-img,.tp-product-img.has-img{width:180px;height:180px}
-  .tp-fitment-col{padding:24px}
+  .tp-fitment-col{padding:24px;padding-left:35px}
   .tp-fitment-more{display:none}
 }
 @media (max-width:420px){
@@ -233,6 +232,10 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
 .tp-band-copy p{margin:0}
 .tp-band .tp-cta{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:12px;margin:0;flex-shrink:0;max-width:100%}
 .tp-band .tp-cta .tp-btn{white-space:nowrap}
+@media (max-width:719px){
+  .tp-band .tp-cta{width:100%;flex-direction:column;align-items:stretch;margin-top:20px}
+  .tp-band .tp-cta .tp-btn{width:100%}
+}
 .tp-main .tp-btn-primary{color:#fff}
 .tp-main .tp-btn-dark{color:#fff}
 .tp-main .tp-btn-dark:hover{color:#fff}
@@ -349,12 +352,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 11R22.5 Highway Steer (16PR)</h3>
               <p>Straight-rib highway steer tread engineered for directional stability, low rolling resistance, and even shoulder wear on long interstate runs.</p>
-              <div class="tp-spec-strip"><span>16PR</span><span>146/143M</span><span>Steer</span><span>8.25" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Highway Steer (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Highway Steer (16PR)" data-quote-size="11R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -376,12 +378,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 11R22.5 Linehaul Drive (16PR)</h3>
               <p>Closed-shoulder block drive pattern delivering high torque traction, wet braking grip, and extended tread life on sealed highways.</p>
-              <div class="tp-spec-strip"><span>16PR</span><span>146/143L/M</span><span>Drive</span><span>8.25" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Linehaul Drive (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Linehaul Drive (16PR)" data-quote-size="11R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -403,12 +404,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 11R22.5 Trailer &amp; All-Position (16PR)</h3>
               <p>Free-rolling multi-rib casing formulated to resist lateral scrub, shoulder wear, and flat-spotting across multi-axle highway trailers.</p>
-              <div class="tp-spec-strip"><span>16PR</span><span>146/143L/M</span><span>Trailer / All-Pos</span><span>8.25" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" data-quote-size="11R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 11R22.5 Trailer &amp; All-Position (16PR)" data-quote-size="11R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -430,12 +430,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 295/80R22.5 Heavy Highway Steer</h3>
               <p>High-load low-profile highway steer radial built for 7.0t+ steer axles, offering precise tracking and cool-running durability.</p>
-              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148M</span><span>Steer</span><span>9.00" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Heavy Highway Steer" data-quote-size="295/80R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Heavy Highway Steer" data-quote-size="295/80R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -457,12 +456,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 295/80R22.5 Linehaul Drive</h3>
               <p>Long-haul drive pattern with deep siped blocks for sustained highway traction, low heat buildup, and high-kilometre wear life.</p>
-              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148M</span><span>Drive</span><span>9.00" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Linehaul Drive" data-quote-size="295/80R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 295/80R22.5 Linehaul Drive" data-quote-size="295/80R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -484,12 +482,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 385/65R22.5 Super Single (20PR)</h3>
               <p>Wide-base 20PR highway casing engineered for high steer axle loads and wide-single trailer setups with reinforced shoulder ribs.</p>
-              <div class="tp-spec-strip"><span>20PR</span><span>160K/158L</span><span>Steer / Trailer</span><span>11.75" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 385/65R22.5 Super Single (20PR)" data-quote-size="385/65R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 385/65R22.5 Super Single (20PR)" data-quote-size="385/65R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -511,12 +508,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 12R22.5 Heavy Linehaul</h3>
               <p>Reinforced high-capacity radial designed for heavy regional haulage, mixed sealed/unsealed roads, and high-axle-load tipper combinations.</p>
-              <div class="tp-spec-strip"><span>16PR/18PR</span><span>152/148L</span><span>All-Pos / Drive</span><span>9.00" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 12R22.5 Heavy Linehaul" data-quote-size="12R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 12R22.5 Heavy Linehaul" data-quote-size="12R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -538,12 +534,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 275/70R22.5 Low-Profile Trailer (16PR)</h3>
               <p>Low-profile 22.5-inch radial providing reduced deck height, lateral stability, and scrub resistance on multi-axle highway trailers.</p>
-              <div class="tp-spec-strip"><span>16PR</span><span>148/145J/L</span><span>Trailer / All-Pos</span><span>8.25" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" data-quote-size="275/70R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 275/70R22.5 Low-Profile Trailer (16PR)" data-quote-size="275/70R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -565,12 +560,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 265/70R19.5 Heavy Trailer</h3>
               <p>High-load 19.5-inch trailer radial built for heavy axle weights, low-deck clearance, and continuous interstate linehaul duties.</p>
-              <div class="tp-spec-strip"><span>16PR/18PR</span><span>143/141J</span><span>Trailer</span><span>7.50" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 265/70R19.5 Heavy Trailer" data-quote-size="265/70R19.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 265/70R19.5 Heavy Trailer" data-quote-size="265/70R19.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
@@ -592,12 +586,11 @@ body{margin:0;background:var(--tp-white);color:var(--tp-ink)}
             <div class="tp-product-info">
               <h3>Triangle 255/70R22.5 Low-Deck Trailer (16PR)</h3>
               <p>Compact-diameter 22.5-inch radial offering highway speed capability, even wear, and maximum cargo height clearance.</p>
-              <div class="tp-spec-strip"><span>16PR</span><span>140/137M</span><span>Trailer</span><span>7.50" Rim</span></div>
             </div>
           </div>
           <div class="tp-product-actions">
-            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product &rarr;</a>
-            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" data-quote-size="255/70R22.5">Request a Quote &rarr;</a>
+            <a class="tp-btn tp-btn-ghost" href="#"><!-- TODO: replace # with the product page URL -->View Product</a>
+            <a class="tp-btn tp-btn-primary" href="#enquire" data-quote-model="Triangle 255/70R22.5 Low-Deck Trailer (16PR)" data-quote-size="255/70R22.5">Request a Quote</a>
           </div>
         </div>
         <div class="tp-fitment-col">
